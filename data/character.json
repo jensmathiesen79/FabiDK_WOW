@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-29T07:24:13.193Z",
+  "last_updated": "2026-11-29T13:10:48.249Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 34,
+    "level": 35,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
@@ -79,20 +79,22 @@
     {
       "slot": "HANDS",
       "slotName": "Hands",
-      "id": 9806,
-      "name": "Superior Gloves of Power",
+      "id": 270045,
+      "name": "Operator's Gloves",
       "quality": "uncommon",
       "inv": "HAND",
       "c": 4,
       "sc": 2,
       "ilvl": null,
       "st": {
-        "ATTACK_POWER": 14
+        "STRENGTH": 6,
+        "STAMINA": 4,
+        "SPIRIT": 4
       },
-      "ar": 55,
+      "ar": 60,
       "dps": 0,
-      "mediaId": 9806,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
+      "mediaId": 270045,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132956.jpg"
     },
     {
       "slot": "HEAD",
@@ -151,21 +153,22 @@
     {
       "slot": "LEGS",
       "slotName": "Legs",
-      "id": 281309,
-      "name": "Razormaw Shorts",
-      "quality": "uncommon",
+      "id": 9624,
+      "name": "Triprunner Dungarees",
+      "quality": "rare",
       "inv": "LEGS",
       "c": 4,
       "sc": 2,
       "ilvl": null,
       "st": {
-        "AGILITY": 8,
+        "AGILITY": 18,
+        "STRENGTH": 3,
         "STAMINA": 6
       },
-      "ar": 82,
+      "ar": 101,
       "dps": 0,
-      "mediaId": 281309,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+      "mediaId": 9624,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg"
     },
     {
       "slot": "NECK",
@@ -318,10 +321,10 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "equipment: 404",
       "profile: 404",
-      "quests/completed: 404",
-      "character-media: 404"
+      "equipment: 404",
+      "character-media: 404",
+      "quests/completed: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -408,7 +411,6 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
-              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -419,7 +421,6 @@
               "armor": "object",
               "stats": "object",
               "sell_price": "object",
-              "requirements": "object",
               "durability": "object"
             },
             "head": {
@@ -603,6 +604,7 @@
             "weapon": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
@@ -909,13 +911,13 @@
       "xhrUrls": [
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
-        "https://geo.battle.net/",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
+        "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
       ],
       "domItems": 0
     }

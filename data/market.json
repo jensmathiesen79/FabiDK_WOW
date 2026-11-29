@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-11-29T07:24:13.193Z",
+  "last_updated": "2026-11-29T13:10:48.249Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 130151
+      "auctions": 161016
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 135042
+      "auctions": 176676
     },
     {
       "id": 112,
@@ -20,45 +20,15 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 22181
+      "auctions": 27531
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 15388
+      "auctions": 20124
     }
   ],
   "upgrades": [
-    {
-      "id": 4253,
-      "name": "Toughened Leather Gloves",
-      "quality": "rare",
-      "inv": "HAND",
-      "slotGroup": "HANDS",
-      "requiredLevel": 22,
-      "usableNow": true,
-      "itemLevel": 27,
-      "stats": {
-        "AGILITY": 6,
-        "STRENGTH": 6,
-        "STAMINA": 3
-      },
-      "armor": 61,
-      "dps": 0,
-      "score": 14.1,
-      "delta": 13,
-      "current": {
-        "name": "Superior Gloves of Power",
-        "score": 1.1
-      },
-      "price": {
-        "copper": 4050,
-        "houseId": 119,
-        "listings": 389
-      },
-      "mediaId": 4253,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
-    },
     {
       "id": 7390,
       "name": "Dusky Boots",
@@ -66,7 +36,7 @@
       "inv": "FEET",
       "slotGroup": "FEET",
       "requiredLevel": 35,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 40,
       "stats": {
         "AGILITY": 11,
@@ -81,42 +51,41 @@
         "score": 1.2
       },
       "price": {
-        "copper": 8989,
+        "copper": 7995,
         "houseId": 111,
-        "listings": 54
+        "listings": 76
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
     },
     {
-      "id": 4254,
-      "name": "Barbaric Gloves",
+      "id": 250608,
+      "name": "Mithril Warhammer",
       "quality": "uncommon",
-      "inv": "HAND",
-      "slotGroup": "HANDS",
-      "requiredLevel": 25,
-      "usableNow": true,
-      "itemLevel": 30,
+      "inv": "TWOHWEAPON",
+      "slotGroup": "MAIN_HAND",
+      "requiredLevel": 38,
+      "usableNow": false,
+      "itemLevel": 43,
       "stats": {
-        "AGILITY": 4,
-        "STRENGTH": 4,
-        "STAMINA": 5
+        "AGILITY": 14,
+        "STRENGTH": 9
       },
-      "armor": 58,
-      "dps": 0,
-      "score": 11.3,
-      "delta": 10.2,
+      "armor": 0,
+      "dps": 32.571426,
+      "score": 217.5,
+      "delta": 10.9,
       "current": {
-        "name": "Superior Gloves of Power",
-        "score": 1.1
+        "name": "Thermaplugg's Left Arm",
+        "score": 206.6
       },
       "price": {
-        "copper": 1499,
+        "copper": 19580,
         "houseId": 111,
-        "listings": 113
+        "listings": 32
       },
-      "mediaId": 4254,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
+      "mediaId": 250608,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
     },
     {
       "id": 5739,
@@ -143,7 +112,7 @@
       "price": {
         "copper": 2819,
         "houseId": 111,
-        "listings": 269
+        "listings": 286
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -170,9 +139,9 @@
         "score": 10.8
       },
       "price": {
-        "copper": 5350,
-        "houseId": 111,
-        "listings": 47
+        "copper": 6000,
+        "houseId": 119,
+        "listings": 394
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -184,7 +153,7 @@
       "inv": "FEET",
       "slotGroup": "FEET",
       "requiredLevel": 35,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 40,
       "stats": {
         "AGILITY": 4,
@@ -199,40 +168,12 @@
         "score": 1.2
       },
       "price": {
-        "copper": 15098,
+        "copper": 19097,
         "houseId": 110,
-        "listings": 4
+        "listings": 6
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
-    },
-    {
-      "id": 7358,
-      "name": "Pilferer's Gloves",
-      "quality": "uncommon",
-      "inv": "HAND",
-      "slotGroup": "HANDS",
-      "requiredLevel": 23,
-      "usableNow": true,
-      "itemLevel": 28,
-      "stats": {
-        "AGILITY": 8
-      },
-      "armor": 56,
-      "dps": 0,
-      "score": 9.1,
-      "delta": 8,
-      "current": {
-        "name": "Superior Gloves of Power",
-        "score": 1.1
-      },
-      "price": {
-        "copper": 2900,
-        "houseId": 110,
-        "listings": 164
-      },
-      "mediaId": 7358,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
     },
     {
       "id": 18948,
@@ -257,42 +198,12 @@
         "score": 5.2
       },
       "price": {
-        "copper": 9898,
+        "copper": 9893,
         "houseId": 111,
-        "listings": 182
+        "listings": 136
       },
       "mediaId": 18948,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg"
-    },
-    {
-      "id": 5963,
-      "name": "Barbaric Leggings",
-      "quality": "uncommon",
-      "inv": "LEGS",
-      "slotGroup": "LEGS",
-      "requiredLevel": 29,
-      "usableNow": true,
-      "itemLevel": 34,
-      "stats": {
-        "AGILITY": 7,
-        "STRENGTH": 7,
-        "STAMINA": 7
-      },
-      "armor": 87,
-      "dps": 0,
-      "score": 18.5,
-      "delta": 5.9,
-      "current": {
-        "name": "Razormaw Shorts",
-        "score": 12.6
-      },
-      "price": {
-        "copper": 3151,
-        "houseId": 110,
-        "listings": 179
-      },
-      "mediaId": 5963,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134592.jpg"
     },
     {
       "id": 7391,
@@ -301,7 +212,7 @@
       "inv": "FEET",
       "slotGroup": "FEET",
       "requiredLevel": 35,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 40,
       "stats": {
         "STAMINA": 10
@@ -315,9 +226,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 5000,
+        "copper": 5645,
         "houseId": 111,
-        "listings": 46
+        "listings": 118
       },
       "mediaId": 7391,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
@@ -343,12 +254,71 @@
         "score": 10.8
       },
       "price": {
-        "copper": 3779,
+        "copper": 3778,
         "houseId": 111,
-        "listings": 188
+        "listings": 213
       },
       "mediaId": 7374,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
+    },
+    {
+      "id": 4253,
+      "name": "Toughened Leather Gloves",
+      "quality": "rare",
+      "inv": "HAND",
+      "slotGroup": "HANDS",
+      "requiredLevel": 22,
+      "usableNow": true,
+      "itemLevel": 27,
+      "stats": {
+        "AGILITY": 6,
+        "STRENGTH": 6,
+        "STAMINA": 3
+      },
+      "armor": 61,
+      "dps": 0,
+      "score": 14.1,
+      "delta": 5.1,
+      "current": {
+        "name": "Operator's Gloves",
+        "score": 9
+      },
+      "price": {
+        "copper": 3500,
+        "houseId": 111,
+        "listings": 502
+      },
+      "mediaId": 4253,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
+    },
+    {
+      "id": 10008,
+      "name": "White Bandit Mask",
+      "quality": "uncommon",
+      "inv": "HEAD",
+      "slotGroup": "HEAD",
+      "requiredLevel": 38,
+      "usableNow": false,
+      "itemLevel": 43,
+      "stats": {
+        "AGILITY": 11,
+        "STRENGTH": 11
+      },
+      "armor": 46,
+      "dps": 0,
+      "score": 21.8,
+      "delta": 5,
+      "current": {
+        "name": "Scaled Leather Headband of the Tiger",
+        "score": 16.8
+      },
+      "price": {
+        "copper": 4688,
+        "houseId": 110,
+        "listings": 347
+      },
+      "mediaId": 10008,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
     },
     {
       "id": 7387,
@@ -372,9 +342,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 2774,
+        "copper": 2775,
         "houseId": 110,
-        "listings": 141
+        "listings": 140
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -400,9 +370,9 @@
         "score": 5.2
       },
       "price": {
-        "copper": 3149,
+        "copper": 2888,
         "houseId": 111,
-        "listings": 263
+        "listings": 395
       },
       "mediaId": 7378,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
@@ -432,7 +402,7 @@
       "price": {
         "copper": 17000,
         "houseId": 119,
-        "listings": 97
+        "listings": 62
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -461,7 +431,7 @@
       "price": {
         "copper": 4889,
         "houseId": 110,
-        "listings": 11
+        "listings": 17
       },
       "mediaId": 5783,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg"
@@ -473,7 +443,7 @@
       "inv": "WAIST",
       "slotGroup": "WAIST",
       "requiredLevel": 35,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 40,
       "stats": {
         "STRENGTH": 11
@@ -487,9 +457,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 7894,
+        "copper": 9000,
         "houseId": 110,
-        "listings": 26
+        "listings": 67
       },
       "mediaId": 4264,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -516,9 +486,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 3400,
-        "houseId": 119,
-        "listings": 759
+        "copper": 4000,
+        "houseId": 110,
+        "listings": 408
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -544,7 +514,7 @@
         "score": 6.1
       },
       "price": {
-        "copper": 17005,
+        "copper": 16505,
         "houseId": 110,
         "listings": 85
       },
@@ -552,32 +522,34 @@
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
     },
     {
-      "id": 7373,
-      "name": "Dusky Leather Leggings",
+      "id": 4254,
+      "name": "Barbaric Gloves",
       "quality": "uncommon",
-      "inv": "LEGS",
-      "slotGroup": "LEGS",
-      "requiredLevel": 28,
+      "inv": "HAND",
+      "slotGroup": "HANDS",
+      "requiredLevel": 25,
       "usableNow": true,
-      "itemLevel": 33,
+      "itemLevel": 30,
       "stats": {
-        "AGILITY": 13
+        "AGILITY": 4,
+        "STRENGTH": 4,
+        "STAMINA": 5
       },
-      "armor": 86,
+      "armor": 58,
       "dps": 0,
-      "score": 14.7,
-      "delta": 2.1,
+      "score": 11.3,
+      "delta": 2.3,
       "current": {
-        "name": "Razormaw Shorts",
-        "score": 12.6
+        "name": "Operator's Gloves",
+        "score": 9
       },
       "price": {
-        "copper": 3209,
-        "houseId": 111,
-        "listings": 109
+        "copper": 2200,
+        "houseId": 110,
+        "listings": 135
       },
-      "mediaId": 7373,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg"
+      "mediaId": 4254,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
     },
     {
       "id": 8192,
@@ -601,17 +573,45 @@
         "score": 14
       },
       "price": {
-        "copper": 8232,
-        "houseId": 111,
-        "listings": 160
+        "copper": 9000,
+        "houseId": 110,
+        "listings": 134
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
+    },
+    {
+      "id": 7358,
+      "name": "Pilferer's Gloves",
+      "quality": "uncommon",
+      "inv": "HAND",
+      "slotGroup": "HANDS",
+      "requiredLevel": 23,
+      "usableNow": true,
+      "itemLevel": 28,
+      "stats": {
+        "AGILITY": 8
+      },
+      "armor": 56,
+      "dps": 0,
+      "score": 9.1,
+      "delta": 0.1,
+      "current": {
+        "name": "Operator's Gloves",
+        "score": 9
+      },
+      "price": {
+        "copper": 3800,
+        "houseId": 119,
+        "listings": 145
+      },
+      "mediaId": 7358,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6024,
-  "unknownItems": 3139,
+  "scannedItems": 6056,
+  "unknownItems": 3149,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

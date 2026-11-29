@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T13:10:48.249Z",
+  "last_updated": "2026-11-29T19:03:02.907Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -79,22 +79,22 @@
     {
       "slot": "HANDS",
       "slotName": "Hands",
-      "id": 270045,
-      "name": "Operator's Gloves",
+      "id": 9892,
+      "name": "Huntsman's Gloves of the Beast",
       "quality": "uncommon",
       "inv": "HAND",
       "c": 4,
       "sc": 2,
       "ilvl": null,
       "st": {
-        "STRENGTH": 6,
-        "STAMINA": 4,
-        "SPIRIT": 4
+        "AGILITY": 5,
+        "STRENGTH": 4,
+        "STAMINA": 9
       },
-      "ar": 60,
+      "ar": 69,
       "dps": 0,
-      "mediaId": 270045,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132956.jpg"
+      "mediaId": 9892,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg"
     },
     {
       "slot": "HEAD",
@@ -321,10 +321,10 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "profile: 404",
       "equipment: 404",
-      "character-media: 404",
-      "quests/completed: 404"
+      "profile: 404",
+      "quests/completed: 404",
+      "character-media: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -408,9 +408,11 @@
             "hand": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
+              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -421,6 +423,7 @@
               "armor": "object",
               "stats": "object",
               "sell_price": "object",
+              "requirements": "object",
               "durability": "object"
             },
             "head": {
@@ -604,7 +607,6 @@
             "weapon": {
               "id": "number",
               "item": "object",
-              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
@@ -909,10 +911,10 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
-        "https://navbar.blizzard.com/base-api/v1/themes/nav",
+        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
+        "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",

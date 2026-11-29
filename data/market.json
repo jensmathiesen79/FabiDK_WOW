@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-11-29T13:10:48.249Z",
+  "last_updated": "2026-11-29T19:03:02.907Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 161016
+      "auctions": 219752
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 176676
+      "auctions": 237515
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 27531
+      "auctions": 33908
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 20124
+      "auctions": 23822
     }
   ],
   "upgrades": [
@@ -51,9 +51,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 7995,
+        "copper": 7094,
         "houseId": 111,
-        "listings": 76
+        "listings": 66
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
@@ -80,9 +80,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 19580,
+        "copper": 19675,
         "houseId": 111,
-        "listings": 32
+        "listings": 35
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
@@ -110,9 +110,9 @@
         "score": 10.8
       },
       "price": {
-        "copper": 2819,
-        "houseId": 111,
-        "listings": 286
+        "copper": 2799,
+        "houseId": 110,
+        "listings": 508
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -139,9 +139,9 @@
         "score": 10.8
       },
       "price": {
-        "copper": 6000,
-        "houseId": 119,
-        "listings": 394
+        "copper": 5350,
+        "houseId": 110,
+        "listings": 495
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -168,9 +168,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 19097,
+        "copper": 19096,
         "houseId": 110,
-        "listings": 6
+        "listings": 15
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
@@ -198,9 +198,9 @@
         "score": 5.2
       },
       "price": {
-        "copper": 9893,
+        "copper": 9498,
         "houseId": 111,
-        "listings": 136
+        "listings": 155
       },
       "mediaId": 18948,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg"
@@ -226,9 +226,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 5645,
+        "copper": 5599,
         "houseId": 111,
-        "listings": 118
+        "listings": 214
       },
       "mediaId": 7391,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
@@ -254,42 +254,12 @@
         "score": 10.8
       },
       "price": {
-        "copper": 3778,
-        "houseId": 111,
-        "listings": 213
+        "copper": 3750,
+        "houseId": 110,
+        "listings": 230
       },
       "mediaId": 7374,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
-    },
-    {
-      "id": 4253,
-      "name": "Toughened Leather Gloves",
-      "quality": "rare",
-      "inv": "HAND",
-      "slotGroup": "HANDS",
-      "requiredLevel": 22,
-      "usableNow": true,
-      "itemLevel": 27,
-      "stats": {
-        "AGILITY": 6,
-        "STRENGTH": 6,
-        "STAMINA": 3
-      },
-      "armor": 61,
-      "dps": 0,
-      "score": 14.1,
-      "delta": 5.1,
-      "current": {
-        "name": "Operator's Gloves",
-        "score": 9
-      },
-      "price": {
-        "copper": 3500,
-        "houseId": 111,
-        "listings": 502
-      },
-      "mediaId": 4253,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
     },
     {
       "id": 10008,
@@ -313,9 +283,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4688,
+        "copper": 4698,
         "houseId": 110,
-        "listings": 347
+        "listings": 333
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -342,9 +312,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 2775,
-        "houseId": 110,
-        "listings": 140
+        "copper": 3340,
+        "houseId": 111,
+        "listings": 102
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -370,9 +340,9 @@
         "score": 5.2
       },
       "price": {
-        "copper": 2888,
+        "copper": 2400,
         "houseId": 111,
-        "listings": 395
+        "listings": 310
       },
       "mediaId": 7378,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
@@ -402,7 +372,7 @@
       "price": {
         "copper": 17000,
         "houseId": 119,
-        "listings": 62
+        "listings": 84
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -431,7 +401,7 @@
       "price": {
         "copper": 4889,
         "houseId": 110,
-        "listings": 17
+        "listings": 19
       },
       "mediaId": 5783,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg"
@@ -457,9 +427,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 9000,
+        "copper": 8995,
         "houseId": 110,
-        "listings": 67
+        "listings": 111
       },
       "mediaId": 4264,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -486,9 +456,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4000,
-        "houseId": 110,
-        "listings": 408
+        "copper": 3769,
+        "houseId": 111,
+        "listings": 1093
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -514,42 +484,12 @@
         "score": 6.1
       },
       "price": {
-        "copper": 16505,
+        "copper": 14400,
         "houseId": 110,
-        "listings": 85
+        "listings": 80
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
-    },
-    {
-      "id": 4254,
-      "name": "Barbaric Gloves",
-      "quality": "uncommon",
-      "inv": "HAND",
-      "slotGroup": "HANDS",
-      "requiredLevel": 25,
-      "usableNow": true,
-      "itemLevel": 30,
-      "stats": {
-        "AGILITY": 4,
-        "STRENGTH": 4,
-        "STAMINA": 5
-      },
-      "armor": 58,
-      "dps": 0,
-      "score": 11.3,
-      "delta": 2.3,
-      "current": {
-        "name": "Operator's Gloves",
-        "score": 9
-      },
-      "price": {
-        "copper": 2200,
-        "houseId": 110,
-        "listings": 135
-      },
-      "mediaId": 4254,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
     },
     {
       "id": 8192,
@@ -575,43 +515,15 @@
       "price": {
         "copper": 9000,
         "houseId": 110,
-        "listings": 134
+        "listings": 197
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
-    },
-    {
-      "id": 7358,
-      "name": "Pilferer's Gloves",
-      "quality": "uncommon",
-      "inv": "HAND",
-      "slotGroup": "HANDS",
-      "requiredLevel": 23,
-      "usableNow": true,
-      "itemLevel": 28,
-      "stats": {
-        "AGILITY": 8
-      },
-      "armor": 56,
-      "dps": 0,
-      "score": 9.1,
-      "delta": 0.1,
-      "current": {
-        "name": "Operator's Gloves",
-        "score": 9
-      },
-      "price": {
-        "copper": 3800,
-        "houseId": 119,
-        "listings": 145
-      },
-      "mediaId": 7358,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6056,
-  "unknownItems": 3149,
+  "scannedItems": 6096,
+  "unknownItems": 3167,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

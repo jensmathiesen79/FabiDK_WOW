@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T19:03:02.907Z",
+  "last_updated": "2026-11-30T01:29:19.459Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -321,8 +321,8 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "equipment: 404",
       "profile: 404",
+      "equipment: 404",
       "quests/completed: 404",
       "character-media: 404"
     ],
@@ -607,6 +607,7 @@
             "weapon": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
@@ -912,8 +913,8 @@
       },
       "xhrUrls": [
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
-        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
+        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",

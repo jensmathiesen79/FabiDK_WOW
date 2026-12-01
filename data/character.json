@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T01:56:45.082Z",
+  "last_updated": "2026-12-01T08:35:18.731Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -325,10 +325,10 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "equipment: 404",
       "profile: 404",
       "quests/completed: 404",
-      "character-media: 404"
+      "character-media: 404",
+      "equipment: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -911,8 +911,8 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/nav",
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
+        "https://navbar.blizzard.com/base-api/v1/en-us/nav",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",

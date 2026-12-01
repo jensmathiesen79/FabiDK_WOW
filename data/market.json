@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-11-30T19:17:16.825Z",
+  "last_updated": "2026-12-01T01:56:45.082Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 197975
+      "auctions": 210952
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 209195
+      "auctions": 229939
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 26918
+      "auctions": 28855
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 20056
+      "auctions": 21451
     }
   ],
   "upgrades": [
@@ -51,9 +51,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 6948,
+        "copper": 5945,
         "houseId": 111,
-        "listings": 40
+        "listings": 45
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
@@ -82,69 +82,10 @@
       "price": {
         "copper": 7000,
         "houseId": 123,
-        "listings": 40
+        "listings": 45
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
-    },
-    {
-      "id": 5739,
-      "name": "Barbaric Harness",
-      "quality": "uncommon",
-      "inv": "CHEST",
-      "slotGroup": "CHEST",
-      "requiredLevel": 33,
-      "usableNow": true,
-      "itemLevel": 38,
-      "stats": {
-        "AGILITY": 8,
-        "STRENGTH": 7,
-        "STAMINA": 8
-      },
-      "armor": 106,
-      "dps": 0,
-      "score": 20.4,
-      "delta": 9.6,
-      "current": {
-        "name": "Superior Tunic of Strength",
-        "score": 10.8
-      },
-      "price": {
-        "copper": 2798,
-        "houseId": 110,
-        "listings": 129
-      },
-      "mediaId": 5739,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
-    },
-    {
-      "id": 8175,
-      "name": "Nightscape Tunic",
-      "quality": "uncommon",
-      "inv": "CHEST",
-      "slotGroup": "CHEST",
-      "requiredLevel": 36,
-      "usableNow": false,
-      "itemLevel": 41,
-      "stats": {
-        "AGILITY": 15,
-        "STAMINA": 6
-      },
-      "armor": 113,
-      "dps": 0,
-      "score": 20.3,
-      "delta": 9.5,
-      "current": {
-        "name": "Superior Tunic of Strength",
-        "score": 10.8
-      },
-      "price": {
-        "copper": 4680,
-        "houseId": 111,
-        "listings": 127
-      },
-      "mediaId": 8175,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
     },
     {
       "id": 274490,
@@ -170,40 +111,10 @@
       "price": {
         "copper": 7500,
         "houseId": 111,
-        "listings": 12
+        "listings": 25
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
-    },
-    {
-      "id": 18948,
-      "name": "Barbaric Bracers",
-      "quality": "rare",
-      "inv": "WRIST",
-      "slotGroup": "WRIST",
-      "requiredLevel": 27,
-      "usableNow": true,
-      "itemLevel": 32,
-      "stats": {
-        "AGILITY": 4,
-        "STRENGTH": 4,
-        "STAMINA": 6
-      },
-      "armor": 47,
-      "dps": 0,
-      "score": 11.5,
-      "delta": 6.3,
-      "current": {
-        "name": "Robust Bracers of Strength",
-        "score": 5.2
-      },
-      "price": {
-        "copper": 8896,
-        "houseId": 111,
-        "listings": 81
-      },
-      "mediaId": 18948,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg"
     },
     {
       "id": 7391,
@@ -226,40 +137,12 @@
         "score": 1.2
       },
       "price": {
-        "copper": 7180,
+        "copper": 5949,
         "houseId": 111,
-        "listings": 224
+        "listings": 296
       },
       "mediaId": 7391,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
-    },
-    {
-      "id": 7374,
-      "name": "Dusky Leather Armor",
-      "quality": "uncommon",
-      "inv": "CHEST",
-      "slotGroup": "CHEST",
-      "requiredLevel": 30,
-      "usableNow": true,
-      "itemLevel": 35,
-      "stats": {
-        "AGILITY": 14
-      },
-      "armor": 102,
-      "dps": 0,
-      "score": 16,
-      "delta": 5.2,
-      "current": {
-        "name": "Superior Tunic of Strength",
-        "score": 10.8
-      },
-      "price": {
-        "copper": 3770,
-        "houseId": 111,
-        "listings": 99
-      },
-      "mediaId": 7374,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
     },
     {
       "id": 10008,
@@ -283,9 +166,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 5200,
-        "houseId": 111,
-        "listings": 146
+        "copper": 4498,
+        "houseId": 110,
+        "listings": 277
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -312,40 +195,12 @@
         "score": 8.3
       },
       "price": {
-        "copper": 4311,
+        "copper": 3750,
         "houseId": 110,
-        "listings": 341
+        "listings": 317
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
-    },
-    {
-      "id": 7378,
-      "name": "Dusky Bracers",
-      "quality": "uncommon",
-      "inv": "WRIST",
-      "slotGroup": "WRIST",
-      "requiredLevel": 32,
-      "usableNow": true,
-      "itemLevel": 37,
-      "stats": {
-        "AGILITY": 8
-      },
-      "armor": 46,
-      "dps": 0,
-      "score": 8.9,
-      "delta": 3.7,
-      "current": {
-        "name": "Robust Bracers of Strength",
-        "score": 5.2
-      },
-      "price": {
-        "copper": 2700,
-        "houseId": 111,
-        "listings": 127
-      },
-      "mediaId": 7378,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
     },
     {
       "id": 6468,
@@ -370,41 +225,12 @@
         "score": 8.3
       },
       "price": {
-        "copper": 16599,
+        "copper": 16387,
         "houseId": 111,
-        "listings": 94
+        "listings": 47
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
-    },
-    {
-      "id": 5783,
-      "name": "Murloc Scale Bracers",
-      "quality": "uncommon",
-      "inv": "WRIST",
-      "slotGroup": "WRIST",
-      "requiredLevel": 33,
-      "usableNow": true,
-      "itemLevel": 38,
-      "stats": {
-        "STRENGTH": 5,
-        "STAMINA": 6
-      },
-      "armor": 47,
-      "dps": 0,
-      "score": 8.4,
-      "delta": 3.2,
-      "current": {
-        "name": "Robust Bracers of Strength",
-        "score": 5.2
-      },
-      "price": {
-        "copper": 5507,
-        "houseId": 110,
-        "listings": 14
-      },
-      "mediaId": 5783,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg"
     },
     {
       "id": 4264,
@@ -427,9 +253,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 6090,
+        "copper": 5800,
         "houseId": 111,
-        "listings": 104
+        "listings": 95
       },
       "mediaId": 4264,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -441,7 +267,7 @@
       "inv": "HEAD",
       "slotGroup": "HEAD",
       "requiredLevel": 36,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 41,
       "stats": {
         "AGILITY": 12,
@@ -456,9 +282,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 3845,
-        "houseId": 110,
-        "listings": 640
+        "copper": 3890,
+        "houseId": 111,
+        "listings": 854
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -478,18 +304,77 @@
       "armor": 30,
       "dps": 0,
       "score": 8.6,
-      "delta": 2.5,
+      "delta": 2.1,
       "current": {
-        "name": "Superior Cloak of the Tiger",
-        "score": 6.1
+        "name": "Twilight Cape of the Bandit",
+        "score": 6.5
       },
       "price": {
-        "copper": 10460,
-        "houseId": 110,
-        "listings": 55
+        "copper": 13307,
+        "houseId": 119,
+        "listings": 28
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
+    },
+    {
+      "id": 5739,
+      "name": "Barbaric Harness",
+      "quality": "uncommon",
+      "inv": "CHEST",
+      "slotGroup": "CHEST",
+      "requiredLevel": 33,
+      "usableNow": true,
+      "itemLevel": 38,
+      "stats": {
+        "AGILITY": 8,
+        "STRENGTH": 7,
+        "STAMINA": 8
+      },
+      "armor": 106,
+      "dps": 0,
+      "score": 20.4,
+      "delta": 1.7,
+      "current": {
+        "name": "Old Leather Jacket",
+        "score": 18.7
+      },
+      "price": {
+        "copper": 2800,
+        "houseId": 111,
+        "listings": 422
+      },
+      "mediaId": 5739,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
+    },
+    {
+      "id": 8175,
+      "name": "Nightscape Tunic",
+      "quality": "uncommon",
+      "inv": "CHEST",
+      "slotGroup": "CHEST",
+      "requiredLevel": 36,
+      "usableNow": true,
+      "itemLevel": 41,
+      "stats": {
+        "AGILITY": 15,
+        "STAMINA": 6
+      },
+      "armor": 113,
+      "dps": 0,
+      "score": 20.3,
+      "delta": 1.6,
+      "current": {
+        "name": "Old Leather Jacket",
+        "score": 18.7
+      },
+      "price": {
+        "copper": 5289,
+        "houseId": 110,
+        "listings": 329
+      },
+      "mediaId": 8175,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
     },
     {
       "id": 8192,
@@ -513,17 +398,17 @@
         "score": 14
       },
       "price": {
-        "copper": 9199,
+        "copper": 8999,
         "houseId": 111,
-        "listings": 71
+        "listings": 154
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6095,
-  "unknownItems": 3163,
+  "scannedItems": 6070,
+  "unknownItems": 3153,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

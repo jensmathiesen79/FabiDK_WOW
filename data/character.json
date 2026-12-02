@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T14:22:16.089Z",
+  "last_updated": "2026-12-02T20:03:51.403Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -327,8 +327,8 @@
     "apiWarnings": [
       "profile: 404",
       "equipment: 404",
-      "character-media: 404",
-      "quests/completed: 404"
+      "quests/completed: 404",
+      "character-media: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",

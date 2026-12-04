@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T20:06:16.109Z",
+  "last_updated": "2026-12-04T02:28:28.768Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -16,8 +16,8 @@
     "averageItemLevel": null
   },
   "media": {
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/58/5292090-main-raw.png",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/58/5292090-avatar.jpg"
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6944/58/5292090-main-raw.png",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6944/58/5292090-avatar.jpg"
   },
   "equipment": [
     {
@@ -285,22 +285,20 @@
     {
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
-      "id": 9459,
-      "name": "Thermaplugg's Left Arm",
-      "quality": "rare",
+      "id": 6365,
+      "name": "Strong Fishing Pole",
+      "quality": "common",
       "inv": "TWOHWEAPON",
       "c": 2,
-      "sc": 1,
+      "sc": 20,
       "ilvl": null,
       "st": {
-        "INTELLECT": 4,
-        "STRENGTH": 17,
-        "STAMINA": 5
+        "BONUS_STAT_FISHING_SKILL,": 5
       },
       "ar": 0,
-      "dps": 31.296295,
-      "mediaId": 9459,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132394.jpg"
+      "dps": 5.666666,
+      "mediaId": 6365,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg"
     },
     {
       "slot": "WRIST",
@@ -326,8 +324,8 @@
   "debug": {
     "apiWarnings": [
       "equipment: 404",
-      "profile: 404",
       "character-media: 404",
+      "profile: 404",
       "quests/completed: 404"
     ],
     "scrape": {
@@ -618,7 +616,6 @@
               "item_class": "object",
               "item_subclass": "object",
               "inventory_type": "object",
-              "binding": "object",
               "weapon": "object",
               "stats": "object",
               "sell_price": "object",
@@ -911,10 +908,10 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/nav",
-        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
+        "https://navbar.blizzard.com/base-api/v1/en-us/nav",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
+        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",

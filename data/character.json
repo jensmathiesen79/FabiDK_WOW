@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T02:28:28.768Z",
+  "last_updated": "2026-12-04T07:36:13.600Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -324,8 +324,8 @@
   "debug": {
     "apiWarnings": [
       "equipment: 404",
-      "character-media: 404",
       "profile: 404",
+      "character-media: 404",
       "quests/completed: 404"
     ],
     "scrape": {
@@ -908,10 +908,10 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
-        "https://navbar.blizzard.com/base-api/v1/themes/nav",
+        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
+        "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",

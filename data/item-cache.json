@@ -279,6 +279,20 @@
     "cls": [],
     "m": 59
   },
+  "85": {
+    "n": "Dirty Leather Vest",
+    "q": "common",
+    "c": 4,
+    "sc": 2,
+    "inv": "CHEST",
+    "il": 5,
+    "rl": 1,
+    "st": {},
+    "ar": 33,
+    "dps": 0,
+    "cls": [],
+    "m": 85
+  },
   "120": {
     "n": "Thug Pants",
     "q": "poor",
@@ -517,6 +531,20 @@
     "cls": [],
     "m": 203
   },
+  "209": {
+    "n": "Dirty Leather Pants",
+    "q": "common",
+    "c": 4,
+    "sc": 2,
+    "inv": "LEGS",
+    "il": 5,
+    "rl": 1,
+    "st": {},
+    "ar": 29,
+    "dps": 0,
+    "cls": [],
+    "m": 209
+  },
   "236": {
     "n": "Cured Leather Armor",
     "q": "common",
@@ -631,6 +659,20 @@
     "dps": 0,
     "cls": [],
     "m": 711
+  },
+  "714": {
+    "n": "Dirty Leather Gloves",
+    "q": "common",
+    "c": 4,
+    "sc": 2,
+    "inv": "HAND",
+    "il": 5,
+    "rl": 1,
+    "st": {},
+    "ar": 21,
+    "dps": 0,
+    "cls": [],
+    "m": 714
   },
   "718": {
     "n": "Scalemail Gloves",
@@ -4065,6 +4107,34 @@
     "dps": 11.351351,
     "cls": [],
     "m": 1831
+  },
+  "1835": {
+    "n": "Dirty Leather Belt",
+    "q": "common",
+    "c": 4,
+    "sc": 2,
+    "inv": "WAIST",
+    "il": 5,
+    "rl": 1,
+    "st": {},
+    "ar": 19,
+    "dps": 0,
+    "cls": [],
+    "m": 1835
+  },
+  "1836": {
+    "n": "Dirty Leather Bracers",
+    "q": "common",
+    "c": 4,
+    "sc": 2,
+    "inv": "WRIST",
+    "il": 5,
+    "rl": 1,
+    "st": {},
+    "ar": 15,
+    "dps": 0,
+    "cls": [],
+    "m": 1836
   },
   "1839": {
     "n": "Rough Leather Belt",
@@ -14703,7 +14773,7 @@
     "miss": "2026-11-30T07:47:06.857Z"
   },
   "4445": {
-    "miss": "2026-11-25T07:33:01.933Z"
+    "miss": "2026-12-05T00:56:37.605Z"
   },
   "4446": {
     "miss": "2026-11-30T07:47:06.857Z"
@@ -18937,7 +19007,7 @@
     "miss": "2026-11-30T07:47:06.857Z"
   },
   "6440": {
-    "miss": "2026-11-25T01:27:16.332Z"
+    "miss": "2026-12-05T00:56:37.605Z"
   },
   "6454": {
     "n": "Manual: Strong Anti-Venom",
@@ -28884,6 +28954,24 @@
   },
   "11603": {
     "miss": "2026-11-20T07:27:47.983Z"
+  },
+  "11606": {
+    "n": "Dark Iron Mail",
+    "q": "uncommon",
+    "c": 4,
+    "sc": 3,
+    "inv": "CHEST",
+    "il": 56,
+    "rl": 51,
+    "st": {
+      "STAMINA": 13,
+      "FIRE_RESISTANCE": 12,
+      "EXTRA_ARMOR": 130
+    },
+    "ar": 303,
+    "dps": 0,
+    "cls": [],
+    "m": 11606
   },
   "11607": {
     "n": "Dark Iron Sunderer",
@@ -42342,7 +42430,7 @@
     "miss": "2026-11-29T19:03:02.907Z"
   },
   "18672": {
-    "miss": "2026-11-27T19:07:59.737Z"
+    "miss": "2026-12-05T00:56:37.605Z"
   },
   "18673": {
     "miss": "2026-11-29T19:03:02.907Z"
@@ -49015,6 +49103,20 @@
     "dps": 0,
     "cls": [],
     "m": 254138
+  },
+  "254139": {
+    "n": "Bottomless Reagent Bag",
+    "q": "common",
+    "c": 1,
+    "sc": 11,
+    "inv": "BAG",
+    "il": 62,
+    "rl": 0,
+    "st": {},
+    "ar": 0,
+    "dps": 0,
+    "cls": [],
+    "m": 254139
   },
   "254140": {
     "n": "Pattern: Bottomless Reagent Bag",

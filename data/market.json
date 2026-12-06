@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-06T07:29:08.184Z",
+  "last_updated": "2026-12-06T20:29:19.637Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 134864
+      "auctions": 235405
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 138138
+      "auctions": 241717
     },
     {
       "id": 112,
@@ -20,99 +20,15 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 22526
+      "auctions": 34022
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 15849
+      "auctions": 25990
     }
   ],
   "upgrades": [
-    {
-      "id": 250608,
-      "name": "Mithril Warhammer",
-      "quality": "uncommon",
-      "inv": "TWOHWEAPON",
-      "slotGroup": "MAIN_HAND",
-      "requiredLevel": 38,
-      "usableNow": false,
-      "itemLevel": 43,
-      "stats": {
-        "AGILITY": 14,
-        "STRENGTH": 9
-      },
-      "armor": 0,
-      "dps": 32.571426,
-      "score": 217.5,
-      "delta": 183.5,
-      "current": {
-        "name": "Strong Fishing Pole",
-        "score": 34
-      },
-      "price": {
-        "copper": 13595,
-        "houseId": 110,
-        "listings": 27
-      },
-      "mediaId": 250608,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
-    },
-    {
-      "id": 2531,
-      "name": "Great Axe",
-      "quality": "common",
-      "inv": "TWOHWEAPON",
-      "slotGroup": "MAIN_HAND",
-      "requiredLevel": 39,
-      "usableNow": false,
-      "itemLevel": 44,
-      "stats": {},
-      "armor": 0,
-      "dps": 31.249998,
-      "score": 187.5,
-      "delta": 153.5,
-      "current": {
-        "name": "Strong Fishing Pole",
-        "score": 34
-      },
-      "price": {
-        "copper": 30000,
-        "houseId": 111,
-        "listings": 1
-      },
-      "mediaId": 2531,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg"
-    },
-    {
-      "id": 3856,
-      "name": "Shadow Crescent Axe",
-      "quality": "uncommon",
-      "inv": "TWOHWEAPON",
-      "slotGroup": "MAIN_HAND",
-      "requiredLevel": 35,
-      "usableNow": true,
-      "itemLevel": 40,
-      "stats": {
-        "STRENGTH": 11,
-        "SPELL_POWER": 10
-      },
-      "armor": 0,
-      "dps": 28.939392,
-      "score": 183.5,
-      "delta": 149.5,
-      "current": {
-        "name": "Strong Fishing Pole",
-        "score": 34
-      },
-      "price": {
-        "copper": 13000,
-        "houseId": 111,
-        "listings": 3
-      },
-      "mediaId": 3856,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132408.jpg"
-    },
     {
       "id": 7390,
       "name": "Dusky Boots",
@@ -135,12 +51,41 @@
         "score": 1.2
       },
       "price": {
-        "copper": 8800,
+        "copper": 8499,
         "houseId": 111,
-        "listings": 69
+        "listings": 65
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
+    },
+    {
+      "id": 250608,
+      "name": "Mithril Warhammer",
+      "quality": "uncommon",
+      "inv": "TWOHWEAPON",
+      "slotGroup": "MAIN_HAND",
+      "requiredLevel": 38,
+      "usableNow": false,
+      "itemLevel": 43,
+      "stats": {
+        "AGILITY": 14,
+        "STRENGTH": 9
+      },
+      "armor": 0,
+      "dps": 32.571426,
+      "score": 217.5,
+      "delta": 10.9,
+      "current": {
+        "name": "Thermaplugg's Left Arm",
+        "score": 206.6
+      },
+      "price": {
+        "copper": 23000,
+        "houseId": 119,
+        "listings": 43
+      },
+      "mediaId": 250608,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
     },
     {
       "id": 274490,
@@ -164,9 +109,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 13347,
-        "houseId": 110,
-        "listings": 4
+        "copper": 6200,
+        "houseId": 119,
+        "listings": 5
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
@@ -192,9 +137,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 8847,
+        "copper": 7450,
         "houseId": 111,
-        "listings": 98
+        "listings": 252
       },
       "mediaId": 7391,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
@@ -221,9 +166,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4297,
+        "copper": 4298,
         "houseId": 110,
-        "listings": 155
+        "listings": 328
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -250,9 +195,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 3200,
+        "copper": 3000,
         "houseId": 111,
-        "listings": 65
+        "listings": 171
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -280,9 +225,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 19999,
-        "houseId": 111,
-        "listings": 41
+        "copper": 20000,
+        "houseId": 119,
+        "listings": 71
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -308,9 +253,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 4300,
+        "copper": 8868,
         "houseId": 111,
-        "listings": 6
+        "listings": 9
       },
       "mediaId": 4264,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -337,9 +282,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 3947,
-        "houseId": 123,
-        "listings": 579
+        "copper": 3798,
+        "houseId": 111,
+        "listings": 973
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -365,9 +310,9 @@
         "score": 6.5
       },
       "price": {
-        "copper": 18085,
+        "copper": 16400,
         "houseId": 111,
-        "listings": 28
+        "listings": 41
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
@@ -395,9 +340,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 2830,
+        "copper": 2778,
         "houseId": 111,
-        "listings": 232
+        "listings": 194
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -424,9 +369,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 4699,
-        "houseId": 111,
-        "listings": 237
+        "copper": 5204,
+        "houseId": 110,
+        "listings": 363
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -453,17 +398,17 @@
         "score": 14
       },
       "price": {
-        "copper": 7000,
-        "houseId": 111,
-        "listings": 148
+        "copper": 8798,
+        "houseId": 110,
+        "listings": 302
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6132,
-  "unknownItems": 3157,
+  "scannedItems": 6149,
+  "unknownItems": 3177,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

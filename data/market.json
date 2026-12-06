@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-05T15:36:04.561Z",
+  "last_updated": "2026-12-06T00:01:51.774Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 197406
+      "auctions": 221458
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 213436
+      "auctions": 243112
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 31788
+      "auctions": 33172
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 22480
+      "auctions": 23912
     }
   ],
   "upgrades": [
@@ -51,38 +51,12 @@
         "score": 34
       },
       "price": {
-        "copper": 15000,
+        "copper": 14875,
         "houseId": 111,
         "listings": 58
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
-    },
-    {
-      "id": 2531,
-      "name": "Great Axe",
-      "quality": "common",
-      "inv": "TWOHWEAPON",
-      "slotGroup": "MAIN_HAND",
-      "requiredLevel": 39,
-      "usableNow": false,
-      "itemLevel": 44,
-      "stats": {},
-      "armor": 0,
-      "dps": 31.249998,
-      "score": 187.5,
-      "delta": 153.5,
-      "current": {
-        "name": "Strong Fishing Pole",
-        "score": 34
-      },
-      "price": {
-        "copper": 40000,
-        "houseId": 111,
-        "listings": 1
-      },
-      "mediaId": 2531,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg"
     },
     {
       "id": 3856,
@@ -106,12 +80,40 @@
         "score": 34
       },
       "price": {
-        "copper": 13998,
+        "copper": 13000,
         "houseId": 111,
-        "listings": 11
+        "listings": 18
       },
       "mediaId": 3856,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132408.jpg"
+    },
+    {
+      "id": 12251,
+      "name": "Big Stick",
+      "quality": "uncommon",
+      "inv": "TWOHWEAPON",
+      "slotGroup": "MAIN_HAND",
+      "requiredLevel": 32,
+      "usableNow": true,
+      "itemLevel": 37,
+      "stats": {
+        "STRENGTH": 15
+      },
+      "armor": 0,
+      "dps": 25.666664,
+      "score": 167.5,
+      "delta": 133.5,
+      "current": {
+        "name": "Strong Fishing Pole",
+        "score": 34
+      },
+      "price": {
+        "copper": 56200,
+        "houseId": 111,
+        "listings": 1
+      },
+      "mediaId": 12251,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135158.jpg"
     },
     {
       "id": 7390,
@@ -135,9 +137,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 8996,
+        "copper": 8993,
         "houseId": 111,
-        "listings": 68
+        "listings": 67
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
@@ -166,7 +168,7 @@
       "price": {
         "copper": 13347,
         "houseId": 110,
-        "listings": 3
+        "listings": 10
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
@@ -192,9 +194,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 8550,
-        "houseId": 119,
-        "listings": 266
+        "copper": 6000,
+        "houseId": 111,
+        "listings": 177
       },
       "mediaId": 7391,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
@@ -221,9 +223,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4249,
-        "houseId": 111,
-        "listings": 492
+        "copper": 4411,
+        "houseId": 110,
+        "listings": 405
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -250,9 +252,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 3299,
+        "copper": 3199,
         "houseId": 111,
-        "listings": 146
+        "listings": 93
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -280,9 +282,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 20054,
+        "copper": 21197,
         "houseId": 111,
-        "listings": 66
+        "listings": 77
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -308,9 +310,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 6596,
+        "copper": 5996,
         "houseId": 110,
-        "listings": 16
+        "listings": 30
       },
       "mediaId": 4264,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -337,9 +339,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4050,
+        "copper": 3909,
         "houseId": 110,
-        "listings": 591
+        "listings": 862
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -365,9 +367,9 @@
         "score": 6.5
       },
       "price": {
-        "copper": 17000,
-        "houseId": 110,
-        "listings": 43
+        "copper": 18090,
+        "houseId": 111,
+        "listings": 60
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
@@ -395,9 +397,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 2848,
+        "copper": 2830,
         "houseId": 111,
-        "listings": 485
+        "listings": 434
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -424,9 +426,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 5044,
-        "houseId": 110,
-        "listings": 263
+        "copper": 4785,
+        "houseId": 111,
+        "listings": 245
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -453,17 +455,17 @@
         "score": 14
       },
       "price": {
-        "copper": 8099,
+        "copper": 8000,
         "houseId": 111,
-        "listings": 212
+        "listings": 352
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6152,
-  "unknownItems": 3168,
+  "scannedItems": 6167,
+  "unknownItems": 3174,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

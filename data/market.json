@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-06T20:29:19.637Z",
+  "last_updated": "2026-12-07T08:05:49.122Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 235405
+      "auctions": 122475
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 241717
+      "auctions": 117103
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 34022
+      "auctions": 20714
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 25990
+      "auctions": 15625
     }
   ],
   "upgrades": [
@@ -51,9 +51,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 8499,
+        "copper": 5599,
         "houseId": 111,
-        "listings": 65
+        "listings": 99
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
@@ -65,7 +65,7 @@
       "inv": "TWOHWEAPON",
       "slotGroup": "MAIN_HAND",
       "requiredLevel": 38,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 43,
       "stats": {
         "AGILITY": 14,
@@ -82,10 +82,40 @@
       "price": {
         "copper": 23000,
         "houseId": 119,
-        "listings": 43
+        "listings": 16
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
+    },
+    {
+      "id": 14652,
+      "name": "Scorpashi Sash",
+      "quality": "uncommon",
+      "inv": "WAIST",
+      "slotGroup": "WAIST",
+      "requiredLevel": 40,
+      "usableNow": false,
+      "itemLevel": 45,
+      "stats": {
+        "AGILITY": 10,
+        "STRENGTH": 4,
+        "STAMINA": 7
+      },
+      "armor": 68,
+      "dps": 0,
+      "score": 18.5,
+      "delta": 10.2,
+      "current": {
+        "name": "Demolition Girdle",
+        "score": 8.3
+      },
+      "price": {
+        "copper": 7899,
+        "houseId": 111,
+        "listings": 13
+      },
+      "mediaId": 14652,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
     },
     {
       "id": 274490,
@@ -111,10 +141,39 @@
       "price": {
         "copper": 6200,
         "houseId": 119,
-        "listings": 5
+        "listings": 9
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+    },
+    {
+      "id": 8195,
+      "name": "Nightscape Cloak",
+      "quality": "uncommon",
+      "inv": "CLOAK",
+      "slotGroup": "BACK",
+      "requiredLevel": 41,
+      "usableNow": false,
+      "itemLevel": 46,
+      "stats": {
+        "AGILITY": 10,
+        "STAMINA": 3
+      },
+      "armor": 30,
+      "dps": 0,
+      "score": 12.1,
+      "delta": 5.6,
+      "current": {
+        "name": "Twilight Cape of the Bandit",
+        "score": 6.5
+      },
+      "price": {
+        "copper": 9289,
+        "houseId": 110,
+        "listings": 183
+      },
+      "mediaId": 8195,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
     },
     {
       "id": 7391,
@@ -137,9 +196,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 7450,
+        "copper": 7049,
         "houseId": 111,
-        "listings": 252
+        "listings": 105
       },
       "mediaId": 7391,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
@@ -151,7 +210,7 @@
       "inv": "HEAD",
       "slotGroup": "HEAD",
       "requiredLevel": 38,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 43,
       "stats": {
         "AGILITY": 11,
@@ -166,9 +225,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4298,
+        "copper": 4249,
         "houseId": 110,
-        "listings": 328
+        "listings": 158
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -197,7 +256,7 @@
       "price": {
         "copper": 3000,
         "houseId": 111,
-        "listings": 171
+        "listings": 163
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -225,39 +284,11 @@
         "score": 8.3
       },
       "price": {
-        "copper": 20000,
-        "houseId": 119,
-        "listings": 71
+        "copper": 22200,
+        "houseId": 111,
+        "listings": 67
       },
       "mediaId": 6468,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
-    },
-    {
-      "id": 4264,
-      "name": "Barbaric Belt",
-      "quality": "uncommon",
-      "inv": "WAIST",
-      "slotGroup": "WAIST",
-      "requiredLevel": 35,
-      "usableNow": true,
-      "itemLevel": 40,
-      "stats": {
-        "STRENGTH": 11
-      },
-      "armor": 62,
-      "dps": 0,
-      "score": 11.1,
-      "delta": 2.8,
-      "current": {
-        "name": "Demolition Girdle",
-        "score": 8.3
-      },
-      "price": {
-        "copper": 8868,
-        "houseId": 111,
-        "listings": 9
-      },
-      "mediaId": 4264,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
     },
     {
@@ -282,9 +313,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 3798,
-        "houseId": 111,
-        "listings": 973
+        "copper": 3949,
+        "houseId": 119,
+        "listings": 297
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -310,9 +341,9 @@
         "score": 6.5
       },
       "price": {
-        "copper": 16400,
+        "copper": 18085,
         "houseId": 111,
-        "listings": 41
+        "listings": 12
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
@@ -342,7 +373,7 @@
       "price": {
         "copper": 2778,
         "houseId": 111,
-        "listings": 194
+        "listings": 78
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -369,9 +400,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 5204,
-        "houseId": 110,
-        "listings": 363
+        "copper": 5600,
+        "houseId": 111,
+        "listings": 127
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -383,7 +414,7 @@
       "inv": "SHOULDER",
       "slotGroup": "SHOULDER",
       "requiredLevel": 37,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 42,
       "stats": {
         "AGILITY": 11,
@@ -398,17 +429,17 @@
         "score": 14
       },
       "price": {
-        "copper": 8798,
-        "houseId": 110,
-        "listings": 302
+        "copper": 7900,
+        "houseId": 111,
+        "listings": 107
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6149,
-  "unknownItems": 3177,
+  "scannedItems": 6102,
+  "unknownItems": 3143,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

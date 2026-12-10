@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-09T11:18:38.075Z",
+  "last_updated": "2026-12-10T02:59:04.136Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 149907
+      "auctions": 210640
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 150420
+      "auctions": 213160
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 20965
+      "auctions": 27397
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 16178
+      "auctions": 20772
     }
   ],
   "upgrades": [
@@ -51,12 +51,40 @@
         "score": 1.2
       },
       "price": {
-        "copper": 9879,
-        "houseId": 110,
-        "listings": 13
+        "copper": 10000,
+        "houseId": 111,
+        "listings": 7
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
+    },
+    {
+      "id": 8197,
+      "name": "Nightscape Boots",
+      "quality": "uncommon",
+      "inv": "FEET",
+      "slotGroup": "FEET",
+      "requiredLevel": 42,
+      "usableNow": false,
+      "itemLevel": 47,
+      "stats": {
+        "AGILITY": 12
+      },
+      "armor": 87,
+      "dps": 0,
+      "score": 13.7,
+      "delta": 12.5,
+      "current": {
+        "name": "Disjointed Shoes",
+        "score": 1.2
+      },
+      "price": {
+        "copper": 10000,
+        "houseId": 119,
+        "listings": 281
+      },
+      "mediaId": 8197,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
     },
     {
       "id": 250608,
@@ -80,9 +108,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 18400,
+        "copper": 16999,
         "houseId": 110,
-        "listings": 35
+        "listings": 43
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
@@ -111,8 +139,8 @@
       },
       "price": {
         "copper": 6400,
-        "houseId": 123,
-        "listings": 34
+        "houseId": 119,
+        "listings": 37
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
@@ -139,9 +167,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 9944,
+        "copper": 11000,
         "houseId": 110,
-        "listings": 10
+        "listings": 11
       },
       "mediaId": 274490,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
@@ -168,40 +196,12 @@
         "score": 6.5
       },
       "price": {
-        "copper": 9000,
+        "copper": 9999,
         "houseId": 119,
-        "listings": 171
+        "listings": 225
       },
       "mediaId": 8195,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
-    },
-    {
-      "id": 7391,
-      "name": "Swift Boots",
-      "quality": "uncommon",
-      "inv": "FEET",
-      "slotGroup": "FEET",
-      "requiredLevel": 35,
-      "usableNow": true,
-      "itemLevel": 40,
-      "stats": {
-        "STAMINA": 10
-      },
-      "armor": 76,
-      "dps": 0,
-      "score": 6.5,
-      "delta": 5.3,
-      "current": {
-        "name": "Disjointed Shoes",
-        "score": 1.2
-      },
-      "price": {
-        "copper": 8550,
-        "houseId": 119,
-        "listings": 96
-      },
-      "mediaId": 7391,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
     },
     {
       "id": 10008,
@@ -225,9 +225,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 5420,
-        "houseId": 111,
-        "listings": 84
+        "copper": 4680,
+        "houseId": 110,
+        "listings": 224
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -254,9 +254,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 3999,
-        "houseId": 110,
-        "listings": 63
+        "copper": 4494,
+        "houseId": 111,
+        "listings": 107
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -284,9 +284,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 19996,
+        "copper": 29900,
         "houseId": 119,
-        "listings": 41
+        "listings": 88
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -313,12 +313,41 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4050,
-        "houseId": 119,
-        "listings": 659
+        "copper": 4299,
+        "houseId": 111,
+        "listings": 924
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
+    },
+    {
+      "id": 5029,
+      "name": "Talisman of the Naga Lord",
+      "quality": "uncommon",
+      "inv": "NECK",
+      "slotGroup": "NECK",
+      "requiredLevel": 42,
+      "usableNow": false,
+      "itemLevel": 47,
+      "stats": {
+        "STRENGTH": 2,
+        "STAMINA": 10
+      },
+      "armor": 0,
+      "dps": 0,
+      "score": 6.8,
+      "delta": 2.2,
+      "current": {
+        "name": "Spectral Necklace of the Gorilla",
+        "score": 4.6
+      },
+      "price": {
+        "copper": 13000,
+        "houseId": 111,
+        "listings": 6
+      },
+      "mediaId": 5029,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
     },
     {
       "id": 10518,
@@ -341,9 +370,9 @@
         "score": 6.5
       },
       "price": {
-        "copper": 7100,
-        "houseId": 111,
-        "listings": 70
+        "copper": 18029,
+        "houseId": 110,
+        "listings": 84
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
@@ -371,9 +400,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 2797,
-        "houseId": 111,
-        "listings": 81
+        "copper": 3370,
+        "houseId": 110,
+        "listings": 431
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -400,9 +429,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 5598,
+        "copper": 5400,
         "houseId": 111,
-        "listings": 115
+        "listings": 172
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -429,17 +458,17 @@
         "score": 14
       },
       "price": {
-        "copper": 9999,
-        "houseId": 110,
-        "listings": 137
+        "copper": 8898,
+        "houseId": 111,
+        "listings": 210
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6113,
-  "unknownItems": 3164,
+  "scannedItems": 6145,
+  "unknownItems": 3178,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

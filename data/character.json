@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-11T15:02:41.643Z",
+  "last_updated": "2026-12-12T09:32:12.343Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 39,
+    "level": 40,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
@@ -121,21 +121,21 @@
     {
       "slot": "FINGER_1",
       "slotName": "Ring 1",
-      "id": 270050,
-      "name": "Fury Ring",
+      "id": 6757,
+      "name": "Jaina's Signet Ring",
       "quality": "uncommon",
       "inv": "FINGER",
       "c": 4,
       "sc": 0,
       "ilvl": null,
       "st": {
-        "STRENGTH": 6,
-        "SPIRIT": 2
+        "STRENGTH": 3,
+        "STAMINA": 7
       },
       "ar": 0,
       "dps": 0,
-      "mediaId": 270050,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg"
+      "mediaId": 6757,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
     },
     {
       "slot": "TRINKET_1",
@@ -913,14 +913,14 @@
       },
       "xhrUrls": [
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
-        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
+        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
       ],
       "domItems": 0
     }

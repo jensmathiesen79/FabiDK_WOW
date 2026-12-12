@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-11T15:02:41.643Z",
+  "last_updated": "2026-12-12T09:32:12.343Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 193603
+      "auctions": 137577
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 205246
+      "auctions": 146231
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 28176
+      "auctions": 21611
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 18615
+      "auctions": 14915
     }
   ],
   "upgrades": [
@@ -51,9 +51,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 9877,
+        "copper": 15088,
         "houseId": 111,
-        "listings": 17
+        "listings": 42
       },
       "mediaId": 7390,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
@@ -79,9 +79,9 @@
         "score": 1.2
       },
       "price": {
-        "copper": 10901,
+        "copper": 9795,
         "houseId": 110,
-        "listings": 534
+        "listings": 421
       },
       "mediaId": 8197,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
@@ -108,9 +108,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 18900,
+        "copper": 20000,
         "houseId": 111,
-        "listings": 16
+        "listings": 24
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
@@ -122,7 +122,7 @@
       "inv": "WAIST",
       "slotGroup": "WAIST",
       "requiredLevel": 40,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 45,
       "stats": {
         "AGILITY": 10,
@@ -138,9 +138,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 10000,
-        "houseId": 110,
-        "listings": 41
+        "copper": 9900,
+        "houseId": 111,
+        "listings": 26
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
@@ -167,7 +167,7 @@
         "score": 1.2
       },
       "price": {
-        "copper": 10000,
+        "copper": 7900,
         "houseId": 110,
         "listings": 12
       },
@@ -196,9 +196,9 @@
         "score": 6.5
       },
       "price": {
-        "copper": 11109,
-        "houseId": 111,
-        "listings": 336
+        "copper": 9598,
+        "houseId": 110,
+        "listings": 217
       },
       "mediaId": 8195,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
@@ -225,9 +225,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4599,
-        "houseId": 111,
-        "listings": 262
+        "copper": 4989,
+        "houseId": 110,
+        "listings": 44
       },
       "mediaId": 10008,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
@@ -254,9 +254,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 3495,
+        "copper": 3480,
         "houseId": 111,
-        "listings": 137
+        "listings": 70
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -284,9 +284,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 27000,
+        "copper": 22429,
         "houseId": 111,
-        "listings": 70
+        "listings": 59
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -313,9 +313,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 4210,
+        "copper": 4190,
         "houseId": 110,
-        "listings": 1416
+        "listings": 576
       },
       "mediaId": 8176,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
@@ -342,9 +342,9 @@
         "score": 4.6
       },
       "price": {
-        "copper": 13000,
-        "houseId": 119,
-        "listings": 18
+        "copper": 13500,
+        "houseId": 110,
+        "listings": 14
       },
       "mediaId": 5029,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
@@ -370,9 +370,9 @@
         "score": 6.5
       },
       "price": {
-        "copper": 13000,
-        "houseId": 111,
-        "listings": 66
+        "copper": 11500,
+        "houseId": 123,
+        "listings": 23
       },
       "mediaId": 10518,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
@@ -400,9 +400,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 3408,
+        "copper": 2900,
         "houseId": 110,
-        "listings": 246
+        "listings": 197
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -429,9 +429,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 4999,
+        "copper": 4900,
         "houseId": 111,
-        "listings": 341
+        "listings": 190
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -458,17 +458,17 @@
         "score": 14
       },
       "price": {
-        "copper": 8649,
+        "copper": 8678,
         "houseId": 111,
-        "listings": 84
+        "listings": 80
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6183,
-  "unknownItems": 3194,
+  "scannedItems": 6165,
+  "unknownItems": 3184,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

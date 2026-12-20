@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-20T17:19:50.726Z",
+  "last_updated": "2026-12-20T21:35:20.104Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 42,
+    "level": 43,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
-    "guild": "The Argent Dawn",
+    "guild": null,
     "ruleset": {
       "id": 3,
       "name": "Roleplay"
@@ -23,22 +23,21 @@
     {
       "slot": "BACK",
       "slotName": "Back",
-      "id": 7436,
-      "name": "Twilight Cape of the Bandit",
+      "id": 4114,
+      "name": "Darktide Cape",
       "quality": "uncommon",
       "inv": "CLOAK",
       "c": 4,
       "sc": 1,
       "ilvl": null,
       "st": {
-        "AGILITY": 3,
-        "STAMINA": 6,
-        "ATTACK_POWER": 7
+        "AGILITY": 6,
+        "STAMINA": 7
       },
-      "ar": 23,
+      "ar": 28,
       "dps": 0,
-      "mediaId": 7436,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133765.jpg"
+      "mediaId": 4114,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133758.jpg"
     },
     {
       "slot": "CHEST",
@@ -63,21 +62,21 @@
     {
       "slot": "FEET",
       "slotName": "Feet",
-      "id": 277226,
-      "name": "Disjointed Shoes",
+      "id": 4109,
+      "name": "Excelsior Boots",
       "quality": "uncommon",
       "inv": "FEET",
       "c": 4,
       "sc": 2,
       "ilvl": null,
       "st": {
-        "ATTACK_POWER": 12,
-        "SPELL_POWER": 5
+        "AGILITY": 9,
+        "STRENGTH": 7
       },
-      "ar": 62,
+      "ar": 77,
       "dps": 0,
-      "mediaId": 277226,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132540.jpg"
+      "mediaId": 4109,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
     },
     {
       "slot": "HANDS",
@@ -102,21 +101,21 @@
     {
       "slot": "HEAD",
       "slotName": "Head",
-      "id": 10406,
-      "name": "Scaled Leather Headband of the Tiger",
+      "id": 9963,
+      "name": "Warmonger's Circlet of the Tiger",
       "quality": "uncommon",
       "inv": "HEAD",
       "c": 4,
-      "sc": 2,
+      "sc": 3,
       "ilvl": null,
       "st": {
-        "AGILITY": 8,
-        "STRENGTH": 8
+        "AGILITY": 13,
+        "STRENGTH": 13
       },
-      "ar": 79,
+      "ar": 214,
       "dps": 0,
-      "mediaId": 10406,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133681.jpg"
+      "mediaId": 9963,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg"
     },
     {
       "slot": "FINGER_1",
@@ -357,7 +356,6 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
-              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -368,7 +366,6 @@
               "armor": "object",
               "stats": "object",
               "sell_price": "object",
-              "requirements": "object",
               "is_subclass_hidden": "boolean"
             },
             "chest": {
@@ -609,6 +606,7 @@
             "weapon": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
@@ -648,17 +646,6 @@
             "id": "number",
             "name": "string",
             "enum": "string",
-            "slug": "string"
-          },
-          "guild": {
-            "faction": {
-              "id": "number",
-              "name": "string",
-              "enum": "string",
-              "slug": "string"
-            },
-            "name": "string",
-            "region": "string",
             "slug": "string"
           },
           "isRemix": "boolean",
@@ -806,12 +793,6 @@
               "id": "number",
               "name": "string",
               "enum": "string",
-              "slug": "string"
-            },
-            "guild": {
-              "faction": "object",
-              "name": "string",
-              "region": "string",
               "slug": "string"
             },
             "isRemix": "boolean",

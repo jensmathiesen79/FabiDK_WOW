@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-20T17:19:50.726Z",
+  "last_updated": "2026-12-20T21:35:20.104Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 209678
+      "auctions": 218379
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 222855
+      "auctions": 236858
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 30993
+      "auctions": 31587
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 21025
+      "auctions": 21093
     }
   ],
   "upgrades": [
@@ -36,7 +36,7 @@
       "inv": "TWOHWEAPON",
       "slotGroup": "MAIN_HAND",
       "requiredLevel": 43,
-      "usableNow": false,
+      "usableNow": true,
       "itemLevel": 48,
       "stats": {
         "STRENGTH": 14,
@@ -57,63 +57,6 @@
       },
       "mediaId": 250612,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
-    },
-    {
-      "id": 7390,
-      "name": "Dusky Boots",
-      "quality": "uncommon",
-      "inv": "FEET",
-      "slotGroup": "FEET",
-      "requiredLevel": 35,
-      "usableNow": true,
-      "itemLevel": 40,
-      "stats": {
-        "AGILITY": 11,
-        "STAMINA": 3
-      },
-      "armor": 76,
-      "dps": 0,
-      "score": 14,
-      "delta": 12.8,
-      "current": {
-        "name": "Disjointed Shoes",
-        "score": 1.2
-      },
-      "price": {
-        "copper": 9500,
-        "houseId": 111,
-        "listings": 12
-      },
-      "mediaId": 7390,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
-    },
-    {
-      "id": 8197,
-      "name": "Nightscape Boots",
-      "quality": "uncommon",
-      "inv": "FEET",
-      "slotGroup": "FEET",
-      "requiredLevel": 42,
-      "usableNow": true,
-      "itemLevel": 47,
-      "stats": {
-        "AGILITY": 12
-      },
-      "armor": 87,
-      "dps": 0,
-      "score": 13.7,
-      "delta": 12.5,
-      "current": {
-        "name": "Disjointed Shoes",
-        "score": 1.2
-      },
-      "price": {
-        "copper": 9350,
-        "houseId": 111,
-        "listings": 234
-      },
-      "mediaId": 8197,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
     },
     {
       "id": 250608,
@@ -137,9 +80,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 18000,
-        "houseId": 111,
-        "listings": 43
+        "copper": 20933,
+        "houseId": 110,
+        "listings": 21
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
@@ -167,129 +110,12 @@
         "score": 8.3
       },
       "price": {
-        "copper": 7100,
+        "copper": 6500,
         "houseId": 111,
-        "listings": 32
+        "listings": 27
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
-    },
-    {
-      "id": 274490,
-      "name": "Centaur Hoofwarmers",
-      "quality": "uncommon",
-      "inv": "FEET",
-      "slotGroup": "FEET",
-      "requiredLevel": 35,
-      "usableNow": true,
-      "itemLevel": 40,
-      "stats": {
-        "AGILITY": 4,
-        "STAMINA": 10
-      },
-      "armor": 76,
-      "dps": 0,
-      "score": 10.5,
-      "delta": 9.3,
-      "current": {
-        "name": "Disjointed Shoes",
-        "score": 1.2
-      },
-      "price": {
-        "copper": 12969,
-        "houseId": 110,
-        "listings": 13
-      },
-      "mediaId": 274490,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
-    },
-    {
-      "id": 8348,
-      "name": "Helm of Fire",
-      "quality": "rare",
-      "inv": "HEAD",
-      "slotGroup": "HEAD",
-      "requiredLevel": 45,
-      "usableNow": false,
-      "itemLevel": 50,
-      "stats": {
-        "AGILITY": 17,
-        "STAMINA": 10,
-        "FIRE_RESISTANCE": 5
-      },
-      "armor": 118,
-      "dps": 0,
-      "score": 24.4,
-      "delta": 7.6,
-      "current": {
-        "name": "Scaled Leather Headband of the Tiger",
-        "score": 16.8
-      },
-      "price": {
-        "copper": 109098,
-        "houseId": 110,
-        "listings": 25
-      },
-      "mediaId": 8348,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg"
-    },
-    {
-      "id": 8195,
-      "name": "Nightscape Cloak",
-      "quality": "uncommon",
-      "inv": "CLOAK",
-      "slotGroup": "BACK",
-      "requiredLevel": 41,
-      "usableNow": true,
-      "itemLevel": 46,
-      "stats": {
-        "AGILITY": 10,
-        "STAMINA": 3
-      },
-      "armor": 30,
-      "dps": 0,
-      "score": 12.1,
-      "delta": 5.6,
-      "current": {
-        "name": "Twilight Cape of the Bandit",
-        "score": 6.5
-      },
-      "price": {
-        "copper": 9780,
-        "houseId": 111,
-        "listings": 265
-      },
-      "mediaId": 8195,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
-    },
-    {
-      "id": 10008,
-      "name": "White Bandit Mask",
-      "quality": "uncommon",
-      "inv": "HEAD",
-      "slotGroup": "HEAD",
-      "requiredLevel": 38,
-      "usableNow": true,
-      "itemLevel": 43,
-      "stats": {
-        "AGILITY": 11,
-        "STRENGTH": 11
-      },
-      "armor": 46,
-      "dps": 0,
-      "score": 21.8,
-      "delta": 5,
-      "current": {
-        "name": "Scaled Leather Headband of the Tiger",
-        "score": 16.8
-      },
-      "price": {
-        "copper": 4350,
-        "houseId": 110,
-        "listings": 294
-      },
-      "mediaId": 10008,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg"
     },
     {
       "id": 7387,
@@ -313,9 +139,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 3094,
+        "copper": 3090,
         "houseId": 111,
-        "listings": 261
+        "listings": 255
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -343,41 +169,12 @@
         "score": 8.3
       },
       "price": {
-        "copper": 29450,
+        "copper": 15000,
         "houseId": 119,
-        "listings": 119
+        "listings": 118
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
-    },
-    {
-      "id": 8176,
-      "name": "Nightscape Headband",
-      "quality": "uncommon",
-      "inv": "HEAD",
-      "slotGroup": "HEAD",
-      "requiredLevel": 36,
-      "usableNow": true,
-      "itemLevel": 41,
-      "stats": {
-        "AGILITY": 12,
-        "STAMINA": 11
-      },
-      "armor": 91,
-      "dps": 0,
-      "score": 19.3,
-      "delta": 2.5,
-      "current": {
-        "name": "Scaled Leather Headband of the Tiger",
-        "score": 16.8
-      },
-      "price": {
-        "copper": 3800,
-        "houseId": 111,
-        "listings": 320
-      },
-      "mediaId": 8176,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
     },
     {
       "id": 5029,
@@ -401,40 +198,41 @@
         "score": 4.6
       },
       "price": {
-        "copper": 9900,
-        "houseId": 110,
-        "listings": 21
+        "copper": 10000,
+        "houseId": 119,
+        "listings": 13
       },
       "mediaId": 5029,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
     },
     {
-      "id": 10518,
-      "name": "Parachute Cloak",
+      "id": 8195,
+      "name": "Nightscape Cloak",
       "quality": "uncommon",
       "inv": "CLOAK",
       "slotGroup": "BACK",
-      "requiredLevel": 0,
+      "requiredLevel": 41,
       "usableNow": true,
-      "itemLevel": 45,
+      "itemLevel": 46,
       "stats": {
-        "AGILITY": 8
+        "AGILITY": 10,
+        "STAMINA": 3
       },
       "armor": 30,
       "dps": 0,
-      "score": 8.6,
-      "delta": 2.1,
+      "score": 12.1,
+      "delta": 2,
       "current": {
-        "name": "Twilight Cape of the Bandit",
-        "score": 6.5
+        "name": "Darktide Cape",
+        "score": 10.1
       },
       "price": {
-        "copper": 14497,
+        "copper": 10822,
         "houseId": 111,
-        "listings": 86
+        "listings": 190
       },
-      "mediaId": 10518,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg"
+      "mediaId": 8195,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
     },
     {
       "id": 5739,
@@ -461,7 +259,7 @@
       "price": {
         "copper": 2879,
         "houseId": 111,
-        "listings": 338
+        "listings": 364
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -488,9 +286,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 4533,
+        "copper": 4454,
         "houseId": 111,
-        "listings": 270
+        "listings": 375
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -517,17 +315,17 @@
         "score": 14
       },
       "price": {
-        "copper": 6900,
-        "houseId": 111,
-        "listings": 44
+        "copper": 9797,
+        "houseId": 110,
+        "listings": 151
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6320,
-  "unknownItems": 3238,
+  "scannedItems": 6321,
+  "unknownItems": 3240,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

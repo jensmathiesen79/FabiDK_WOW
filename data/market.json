@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-20T21:35:20.104Z",
+  "last_updated": "2026-12-21T05:37:24.675Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 218379
+      "auctions": 153968
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 236858
+      "auctions": 156905
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 31587
+      "auctions": 21505
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 21093
+      "auctions": 15314
     }
   ],
   "upgrades": [
@@ -51,9 +51,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 49900,
-        "houseId": 110,
-        "listings": 14
+        "copper": 49889,
+        "houseId": 111,
+        "listings": 4
       },
       "mediaId": 250612,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
@@ -80,9 +80,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 20933,
+        "copper": 19902,
         "houseId": 110,
-        "listings": 21
+        "listings": 27
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
@@ -110,9 +110,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 6500,
-        "houseId": 111,
-        "listings": 27
+        "copper": 9099,
+        "houseId": 110,
+        "listings": 5
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
@@ -139,9 +139,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 3090,
+        "copper": 3094,
         "houseId": 111,
-        "listings": 255
+        "listings": 144
       },
       "mediaId": 7387,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
@@ -169,9 +169,9 @@
         "score": 8.3
       },
       "price": {
-        "copper": 15000,
+        "copper": 21000,
         "houseId": 119,
-        "listings": 118
+        "listings": 91
       },
       "mediaId": 6468,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
@@ -198,9 +198,9 @@
         "score": 4.6
       },
       "price": {
-        "copper": 10000,
-        "houseId": 119,
-        "listings": 13
+        "copper": 15000,
+        "houseId": 123,
+        "listings": 12
       },
       "mediaId": 5029,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
@@ -227,9 +227,9 @@
         "score": 10.1
       },
       "price": {
-        "copper": 10822,
+        "copper": 10600,
         "houseId": 111,
-        "listings": 190
+        "listings": 152
       },
       "mediaId": 8195,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
@@ -257,9 +257,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 2879,
+        "copper": 2878,
         "houseId": 111,
-        "listings": 364
+        "listings": 155
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -286,9 +286,9 @@
         "score": 18.7
       },
       "price": {
-        "copper": 4454,
+        "copper": 4498,
         "houseId": 111,
-        "listings": 375
+        "listings": 244
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
@@ -315,17 +315,17 @@
         "score": 14
       },
       "price": {
-        "copper": 9797,
+        "copper": 9779,
         "houseId": 110,
-        "listings": 151
+        "listings": 112
       },
       "mediaId": 8192,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6321,
-  "unknownItems": 3240,
+  "scannedItems": 6315,
+  "unknownItems": 3239,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

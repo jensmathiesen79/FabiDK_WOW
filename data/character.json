@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-22T13:58:10.038Z",
+  "last_updated": "2026-12-22T23:04:31.080Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 43,
+    "level": 44,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
@@ -42,22 +42,22 @@
     {
       "slot": "CHEST",
       "slotName": "Chest",
-      "id": 280505,
-      "name": "Old Leather Jacket",
-      "quality": "uncommon",
+      "id": 1715,
+      "name": "Polished Jazeraint Armor",
+      "quality": "rare",
       "inv": "CHEST",
       "c": 4,
-      "sc": 2,
+      "sc": 3,
       "ilvl": null,
       "st": {
-        "AGILITY": 2,
-        "STRENGTH": 15,
-        "STAMINA": 2
+        "STRENGTH": 9,
+        "STAMINA": 10,
+        "SPIRIT": 17
       },
-      "ar": 109,
+      "ar": 270,
       "dps": 0,
-      "mediaId": 280505,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135012.jpg"
+      "mediaId": 1715,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132631.jpg"
     },
     {
       "slot": "FEET",
@@ -245,41 +245,42 @@
     {
       "slot": "SHOULDER",
       "slotName": "Shoulders",
-      "id": 5964,
-      "name": "Barbaric Shoulders",
+      "id": 9965,
+      "name": "Warmonger's Pauldrons of the Beast",
       "quality": "uncommon",
       "inv": "SHOULDER",
       "c": 4,
-      "sc": 2,
+      "sc": 3,
       "ilvl": null,
       "st": {
-        "AGILITY": 5,
+        "AGILITY": 6,
         "STRENGTH": 5,
-        "STAMINA": 6
+        "STAMINA": 11
       },
-      "ar": 76,
+      "ar": 201,
       "dps": 0,
-      "mediaId": 5964,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
+      "mediaId": 9965,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg"
     },
     {
       "slot": "WAIST",
       "slotName": "Waist",
-      "id": 273807,
-      "name": "Demolition Girdle",
-      "quality": "rare",
+      "id": 7535,
+      "name": "Cabalist Belt of the Beast",
+      "quality": "uncommon",
       "inv": "WAIST",
       "c": 4,
       "sc": 2,
       "ilvl": null,
       "st": {
-        "STRENGTH": 8,
-        "SPELL_DAMAGE_DONE": 9
+        "AGILITY": 6,
+        "STRENGTH": 4,
+        "STAMINA": 10
       },
-      "ar": 57,
+      "ar": 70,
       "dps": 0,
-      "mediaId": 273807,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
+      "mediaId": 7535,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
     },
     {
       "slot": "MAIN_HAND",
@@ -304,30 +305,30 @@
     {
       "slot": "WRIST",
       "slotName": "Wrist",
-      "id": 270080,
-      "name": "Arathi Armbands",
+      "id": 7545,
+      "name": "Champion's Bracers of the Tiger",
       "quality": "uncommon",
       "inv": "WRIST",
       "c": 4,
-      "sc": 2,
+      "sc": 3,
       "ilvl": null,
       "st": {
-        "AGILITY": 5,
+        "AGILITY": 7,
         "STRENGTH": 7
       },
-      "ar": 48,
+      "ar": 109,
       "dps": 0,
-      "mediaId": 270080,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg"
+      "mediaId": 7545,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
     }
   ],
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "profile: 404",
       "equipment: 404",
-      "character-media: 404",
-      "quests/completed: 404"
+      "profile: 404",
+      "quests/completed: 404",
+      "character-media: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -371,9 +372,9 @@
             "chest": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
-              "context": "number",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -384,11 +385,13 @@
               "armor": "object",
               "stats": "object",
               "sell_price": "object",
+              "requirements": "object",
               "durability": "object"
             },
             "foot": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
@@ -483,6 +486,7 @@
             "leg": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
@@ -571,6 +575,8 @@
               "item": "object",
               "slot": "object",
               "quantity": "number",
+              "context": "number",
+              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -590,6 +596,7 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
+              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -628,6 +635,7 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
+              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -638,6 +646,7 @@
               "armor": "object",
               "stats": "object",
               "sell_price": "object",
+              "requirements": "object",
               "durability": "object"
             }
           },
@@ -893,13 +902,13 @@
       "xhrUrls": [
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
+        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
-        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
       ],
       "domItems": 0
     }

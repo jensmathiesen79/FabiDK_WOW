@@ -1739,7 +1739,7 @@
     "miss": "2026-12-21T15:14:32.114Z"
   },
   "1314": {
-    "miss": "2026-12-15T13:55:23.534Z"
+    "miss": "2026-12-22T23:04:31.080Z"
   },
   "1315": {
     "miss": "2026-12-21T15:14:32.114Z"
@@ -7504,6 +7504,34 @@
     "dps": 31.249998,
     "cls": [],
     "m": 2531
+  },
+  "2532": {
+    "n": "Morning Star",
+    "q": "common",
+    "c": 2,
+    "sc": 4,
+    "inv": "WEAPONMAINHAND",
+    "il": 46,
+    "rl": 41,
+    "st": {},
+    "ar": 0,
+    "dps": 25.789473,
+    "cls": [],
+    "m": 2532
+  },
+  "2533": {
+    "n": "War Maul",
+    "q": "common",
+    "c": 2,
+    "sc": 5,
+    "inv": "TWOHWEAPON",
+    "il": 45,
+    "rl": 40,
+    "st": {},
+    "ar": 0,
+    "dps": 32.42424,
+    "cls": [],
+    "m": 2533
   },
   "2534": {
     "n": "Rondel",
@@ -54098,6 +54126,9 @@
   "273946": {
     "miss": "2026-12-21T05:37:24.675Z"
   },
+  "273947": {
+    "miss": "2026-12-22T23:04:31.080Z"
+  },
   "273948": {
     "miss": "2026-12-19T12:01:37.221Z"
   },
@@ -55441,7 +55472,7 @@
     "miss": "2026-12-18T21:58:19.585Z"
   },
   "277064": {
-    "miss": "2026-12-13T04:23:49.549Z"
+    "miss": "2026-12-22T23:04:31.080Z"
   },
   "277065": {
     "miss": "2026-12-20T04:57:19.686Z"
@@ -56247,7 +56278,7 @@
     "miss": "2026-12-21T15:14:32.114Z"
   },
   "281750": {
-    "miss": "2026-12-15T13:55:23.534Z"
+    "miss": "2026-12-22T23:04:31.080Z"
   },
   "281891": {
     "miss": "2026-12-17T12:59:52.354Z"
@@ -56661,7 +56692,7 @@
     "miss": "2026-12-22T13:58:10.038Z"
   },
   "284708": {
-    "miss": "2026-12-15T13:55:23.534Z"
+    "miss": "2026-12-22T23:04:31.080Z"
   },
   "284712": {
     "miss": "2026-12-21T15:14:32.114Z"
@@ -56881,7 +56912,7 @@
     "miss": "2026-12-20T04:57:19.686Z"
   },
   "286755": {
-    "miss": "2026-12-15T13:55:23.534Z"
+    "miss": "2026-12-22T23:04:31.080Z"
   },
   "286977": {
     "miss": "2026-12-21T15:14:32.114Z"
@@ -57252,5 +57283,11 @@
   "m8348": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
   "m9963": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg",
   "m4109": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
-  "m4114": "https://render.worldofwarcraft.com/forever-eu/icons/56/133758.jpg"
+  "m4114": "https://render.worldofwarcraft.com/forever-eu/icons/56/133758.jpg",
+  "m9965": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+  "m7535": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+  "m1715": "https://render.worldofwarcraft.com/forever-eu/icons/56/132631.jpg",
+  "m7545": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
+  "m252467": "https://render.worldofwarcraft.com/forever-eu/icons/56/360286.jpg",
+  "m15083": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg"
 }

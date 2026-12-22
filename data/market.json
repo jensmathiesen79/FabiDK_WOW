@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-22T13:58:10.038Z",
+  "last_updated": "2026-12-22T23:04:31.080Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 157623
+      "auctions": 216130
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 164165
+      "auctions": 222188
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 23273
+      "auctions": 30327
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 17158
+      "auctions": 20729
     }
   ],
   "upgrades": [
@@ -53,7 +53,7 @@
       "price": {
         "copper": 35089,
         "houseId": 111,
-        "listings": 2
+        "listings": 8
       },
       "mediaId": 250612,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
@@ -80,12 +80,71 @@
         "score": 206.6
       },
       "price": {
-        "copper": 15000,
+        "copper": 13900,
         "houseId": 110,
-        "listings": 9
+        "listings": 36
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
+    },
+    {
+      "id": 15083,
+      "name": "Wicked Leather Gauntlets",
+      "quality": "uncommon",
+      "inv": "HAND",
+      "slotGroup": "HANDS",
+      "requiredLevel": 47,
+      "usableNow": false,
+      "itemLevel": 52,
+      "stats": {
+        "AGILITY": 12,
+        "STAMINA": 11
+      },
+      "armor": 86,
+      "dps": 0,
+      "score": 19.2,
+      "delta": 4.7,
+      "current": {
+        "name": "Huntsman's Gloves of the Beast",
+        "score": 14.5
+      },
+      "price": {
+        "copper": 10728,
+        "houseId": 111,
+        "listings": 493
+      },
+      "mediaId": 15083,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg"
+    },
+    {
+      "id": 252467,
+      "name": "Blue Suede Shoes",
+      "quality": "uncommon",
+      "inv": "FEET",
+      "slotGroup": "FEET",
+      "requiredLevel": 47,
+      "usableNow": false,
+      "itemLevel": 52,
+      "stats": {
+        "AGILITY": 5,
+        "STRENGTH": 10,
+        "STAMINA": 11
+      },
+      "armor": 94,
+      "dps": 0,
+      "score": 21.4,
+      "delta": 4.6,
+      "current": {
+        "name": "Excelsior Boots",
+        "score": 16.8
+      },
+      "price": {
+        "copper": 10783,
+        "houseId": 111,
+        "listings": 427
+      },
+      "mediaId": 252467,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/360286.jpg"
     },
     {
       "id": 14652,
@@ -104,77 +163,18 @@
       "armor": 68,
       "dps": 0,
       "score": 18.5,
-      "delta": 10.2,
+      "delta": 2.5,
       "current": {
-        "name": "Demolition Girdle",
-        "score": 8.3
+        "name": "Cabalist Belt of the Beast",
+        "score": 16
       },
       "price": {
-        "copper": 8888,
+        "copper": 8499,
         "houseId": 111,
-        "listings": 23
+        "listings": 52
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
-    },
-    {
-      "id": 7387,
-      "name": "Dusky Belt",
-      "quality": "uncommon",
-      "inv": "WAIST",
-      "slotGroup": "WAIST",
-      "requiredLevel": 34,
-      "usableNow": true,
-      "itemLevel": 39,
-      "stats": {
-        "AGILITY": 8,
-        "STAMINA": 8
-      },
-      "armor": 61,
-      "dps": 0,
-      "score": 13.2,
-      "delta": 4.9,
-      "current": {
-        "name": "Demolition Girdle",
-        "score": 8.3
-      },
-      "price": {
-        "copper": 3850,
-        "houseId": 119,
-        "listings": 138
-      },
-      "mediaId": 7387,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg"
-    },
-    {
-      "id": 6468,
-      "name": "Deviate Scale Belt",
-      "quality": "rare",
-      "inv": "WAIST",
-      "slotGroup": "WAIST",
-      "requiredLevel": 18,
-      "usableNow": true,
-      "itemLevel": 23,
-      "stats": {
-        "AGILITY": 5,
-        "STRENGTH": 3,
-        "STAMINA": 6
-      },
-      "armor": 51,
-      "dps": 0,
-      "score": 11.7,
-      "delta": 3.4,
-      "current": {
-        "name": "Demolition Girdle",
-        "score": 8.3
-      },
-      "price": {
-        "copper": 35000,
-        "houseId": 119,
-        "listings": 73
-      },
-      "mediaId": 6468,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg"
     },
     {
       "id": 5029,
@@ -227,9 +227,9 @@
         "score": 10.1
       },
       "price": {
-        "copper": 9899,
+        "copper": 9600,
         "houseId": 111,
-        "listings": 263
+        "listings": 249
       },
       "mediaId": 8195,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
@@ -251,15 +251,15 @@
       "armor": 106,
       "dps": 0,
       "score": 20.4,
-      "delta": 1.7,
+      "delta": 0.2,
       "current": {
-        "name": "Old Leather Jacket",
-        "score": 18.7
+        "name": "Polished Jazeraint Armor",
+        "score": 20.2
       },
       "price": {
-        "copper": 2869,
+        "copper": 2870,
         "houseId": 111,
-        "listings": 114
+        "listings": 171
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -280,52 +280,23 @@
       "armor": 113,
       "dps": 0,
       "score": 20.3,
-      "delta": 1.6,
+      "delta": 0.1,
       "current": {
-        "name": "Old Leather Jacket",
-        "score": 18.7
+        "name": "Polished Jazeraint Armor",
+        "score": 20.2
       },
       "price": {
-        "copper": 4989,
+        "copper": 4400,
         "houseId": 111,
-        "listings": 457
+        "listings": 377
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
-    },
-    {
-      "id": 8192,
-      "name": "Nightscape Shoulders",
-      "quality": "uncommon",
-      "inv": "SHOULDER",
-      "slotGroup": "SHOULDER",
-      "requiredLevel": 37,
-      "usableNow": true,
-      "itemLevel": 42,
-      "stats": {
-        "AGILITY": 11,
-        "STAMINA": 5
-      },
-      "armor": 86,
-      "dps": 0,
-      "score": 15.2,
-      "delta": 1.2,
-      "current": {
-        "name": "Barbaric Shoulders",
-        "score": 14
-      },
-      "price": {
-        "copper": 7097,
-        "houseId": 110,
-        "listings": 88
-      },
-      "mediaId": 8192,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6290,
-  "unknownItems": 3228,
+  "scannedItems": 6342,
+  "unknownItems": 3244,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

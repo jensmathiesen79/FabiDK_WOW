@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-23T05:58:28.133Z",
+  "last_updated": "2026-12-23T13:46:05.676Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 142388
+      "auctions": 166303
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 143031
+      "auctions": 170255
     },
     {
       "id": 112,
@@ -20,15 +20,44 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 20442
+      "auctions": 24868
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 14323
+      "auctions": 16480
     }
   ],
   "upgrades": [
+    {
+      "id": 250612,
+      "name": "Charged Mithril Battleaxe",
+      "quality": "uncommon",
+      "inv": "TWOHWEAPON",
+      "slotGroup": "MAIN_HAND",
+      "requiredLevel": 43,
+      "usableNow": true,
+      "itemLevel": 48,
+      "stats": {
+        "STRENGTH": 14,
+        "SPELL_POWER": 15
+      },
+      "armor": 0,
+      "dps": 37.272724,
+      "score": 236.2,
+      "delta": 29.6,
+      "current": {
+        "name": "Thermaplugg's Left Arm",
+        "score": 206.6
+      },
+      "price": {
+        "copper": 35089,
+        "houseId": 111,
+        "listings": 8
+      },
+      "mediaId": 250612,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
+    },
     {
       "id": 250608,
       "name": "Mithril Warhammer",
@@ -51,9 +80,9 @@
         "score": 206.6
       },
       "price": {
-        "copper": 28550,
-        "houseId": 111,
-        "listings": 17
+        "copper": 22500,
+        "houseId": 110,
+        "listings": 38
       },
       "mediaId": 250608,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133040.jpg"
@@ -80,9 +109,9 @@
         "score": 14.5
       },
       "price": {
-        "copper": 10597,
+        "copper": 10249,
         "houseId": 111,
-        "listings": 383
+        "listings": 850
       },
       "mediaId": 15083,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg"
@@ -110,9 +139,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 10778,
+        "copper": 10495,
         "houseId": 111,
-        "listings": 228
+        "listings": 463
       },
       "mediaId": 252467,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/360286.jpg"
@@ -141,8 +170,8 @@
       },
       "price": {
         "copper": 8000,
-        "houseId": 110,
-        "listings": 27
+        "houseId": 111,
+        "listings": 35
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
@@ -169,7 +198,7 @@
         "score": 4.6
       },
       "price": {
-        "copper": 9900,
+        "copper": 10000,
         "houseId": 111,
         "listings": 11
       },
@@ -198,9 +227,9 @@
         "score": 10.1
       },
       "price": {
-        "copper": 9494,
+        "copper": 9394,
         "houseId": 111,
-        "listings": 211
+        "listings": 141
       },
       "mediaId": 8195,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
@@ -228,9 +257,9 @@
         "score": 20.2
       },
       "price": {
-        "copper": 2868,
+        "copper": 2800,
         "houseId": 111,
-        "listings": 90
+        "listings": 125
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -257,17 +286,17 @@
         "score": 20.2
       },
       "price": {
-        "copper": 4497,
+        "copper": 4496,
         "houseId": 111,
-        "listings": 187
+        "listings": 341
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6290,
-  "unknownItems": 3220,
+  "scannedItems": 6311,
+  "unknownItems": 3241,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

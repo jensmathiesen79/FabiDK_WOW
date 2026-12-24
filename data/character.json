@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T06:00:32.653Z",
+  "last_updated": "2026-12-24T13:50:24.572Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -210,21 +210,37 @@
     {
       "slot": "FINGER_2",
       "slotName": "Ring 2",
-      "id": 270053,
-      "name": "Ring of Ruin",
-      "quality": "uncommon",
+      "id": 9533,
+      "name": "Masons Fraternity Ring",
+      "quality": "rare",
       "inv": "FINGER",
       "c": 4,
       "sc": 0,
       "ilvl": null,
       "st": {
-        "AGILITY": 6,
-        "STRENGTH": 4
+        "AGILITY": 14,
+        "STAMINA": 5
       },
       "ar": 0,
       "dps": 0,
-      "mediaId": 270053,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
+      "mediaId": 9533,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+    },
+    {
+      "slot": "TRINKET_2",
+      "slotName": "Trinket 2",
+      "id": 274648,
+      "name": "The Desert Rose",
+      "quality": "rare",
+      "inv": "TRINKET",
+      "c": 4,
+      "sc": 0,
+      "ilvl": null,
+      "st": {},
+      "ar": 0,
+      "dps": 0,
+      "mediaId": 274648,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134128.jpg"
     },
     {
       "slot": "SHIRT",
@@ -285,22 +301,21 @@
     {
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
-      "id": 9459,
-      "name": "Thermaplugg's Left Arm",
-      "quality": "rare",
+      "id": 15262,
+      "name": "Greater Maul of the Gorilla",
+      "quality": "uncommon",
       "inv": "TWOHWEAPON",
       "c": 2,
-      "sc": 1,
+      "sc": 5,
       "ilvl": null,
       "st": {
-        "INTELLECT": 4,
-        "STRENGTH": 17,
-        "STAMINA": 5
+        "INTELLECT": 13,
+        "STRENGTH": 13
       },
       "ar": 0,
-      "dps": 31.296295,
-      "mediaId": 9459,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132394.jpg"
+      "dps": 35.735294,
+      "mediaId": 15262,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133056.jpg"
     },
     {
       "slot": "WRIST",
@@ -325,8 +340,8 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "equipment: 404",
       "profile: 404",
+      "equipment: 404",
       "character-media: 404",
       "quests/completed: 404"
     ],
@@ -555,6 +570,25 @@
               "sell_price": "object",
               "is_subclass_hidden": "boolean"
             },
+            "rightTrinket": {
+              "id": "number",
+              "item": "object",
+              "slot": "object",
+              "quantity": "number",
+              "context": "number",
+              "quality": "object",
+              "name": "string",
+              "media": "object",
+              "item_class": "object",
+              "item_subclass": "object",
+              "inventory_type": "object",
+              "binding": "object",
+              "unique_equipped": "string",
+              "spells": "object",
+              "sell_price": "object",
+              "requirements": "object",
+              "is_subclass_hidden": "boolean"
+            },
             "shirt": {
               "id": "number",
               "item": "object",
@@ -613,9 +647,11 @@
             "weapon": {
               "id": "number",
               "item": "object",
+              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
+              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -791,6 +827,7 @@
               "neck": "object",
               "ranged": "object",
               "rightFinger": "object",
+              "rightTrinket": "object",
               "shirt": "object",
               "shoulder": "object",
               "waist": "object",
@@ -900,15 +937,15 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
+        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
       ],
       "domItems": 0
     }

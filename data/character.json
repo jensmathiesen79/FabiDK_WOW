@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-26T12:59:13.058Z",
+  "last_updated": "2026-12-26T21:48:27.820Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 44,
+    "level": 45,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
-    "guild": null,
+    "guild": "There and Back Again",
     "ruleset": {
       "id": 3,
       "name": "Roleplay"
@@ -301,21 +301,18 @@
     {
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
-      "id": 15262,
-      "name": "Greater Maul of the Gorilla",
-      "quality": "uncommon",
+      "id": 9477,
+      "name": "The Chief's Enforcer",
+      "quality": "rare",
       "inv": "TWOHWEAPON",
       "c": 2,
-      "sc": 5,
+      "sc": 10,
       "ilvl": null,
-      "st": {
-        "INTELLECT": 13,
-        "STRENGTH": 13
-      },
+      "st": {},
       "ar": 0,
-      "dps": 35.735294,
-      "mediaId": 15262,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133056.jpg"
+      "dps": 43.52941,
+      "mediaId": 9477,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg"
     },
     {
       "slot": "WRIST",
@@ -342,8 +339,8 @@
     "apiWarnings": [
       "equipment: 404",
       "character-media: 404",
-      "profile: 404",
-      "quests/completed: 404"
+      "quests/completed: 404",
+      "profile: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -651,7 +648,6 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
-              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -660,7 +656,7 @@
               "inventory_type": "object",
               "binding": "object",
               "weapon": "object",
-              "stats": "object",
+              "spells": "object",
               "sell_price": "object",
               "requirements": "object",
               "durability": "object"
@@ -690,6 +686,17 @@
             "id": "number",
             "name": "string",
             "enum": "string",
+            "slug": "string"
+          },
+          "guild": {
+            "faction": {
+              "id": "number",
+              "name": "string",
+              "enum": "string",
+              "slug": "string"
+            },
+            "name": "string",
+            "region": "string",
             "slug": "string"
           },
           "isRemix": "boolean",
@@ -840,6 +847,12 @@
               "enum": "string",
               "slug": "string"
             },
+            "guild": {
+              "faction": "object",
+              "name": "string",
+              "region": "string",
+              "slug": "string"
+            },
             "isRemix": "boolean",
             "lastUpdatedTimestamp": {
               "epoch": "number",
@@ -939,13 +952,13 @@
       "xhrUrls": [
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
-        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
-        "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
+        "https://navbar.blizzard.com/base-api/v1/themes/nav",
+        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
-        "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-2509-7974-8c3e-c9d9de5bcc5e/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
+        "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
       ],
       "domItems": 0
     }

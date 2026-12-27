@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-27T13:13:29.598Z",
+  "last_updated": "2026-12-27T22:14:53.679Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 45,
+    "level": 46,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
@@ -337,10 +337,10 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "profile: 404",
+      "character-media: 404",
       "quests/completed: 404",
-      "equipment: 404",
-      "character-media: 404"
+      "profile: 404",
+      "equipment: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -950,8 +950,8 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
+        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",

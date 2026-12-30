@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-30T06:21:12.482Z",
+  "last_updated": "2026-12-30T23:36:49.602Z",
   "error": null,
   "houses": [
     {
       "id": 110,
       "name": "Alliance Auction House",
-      "auctions": 133206
+      "auctions": 202493
     },
     {
       "id": 111,
       "name": "Alliance Auction House",
-      "auctions": 146671
+      "auctions": 235443
     },
     {
       "id": 112,
@@ -20,12 +20,12 @@
     {
       "id": 119,
       "name": "Alliance Auction House",
-      "auctions": 21811
+      "auctions": 31682
     },
     {
       "id": 123,
       "name": "Alliance Auction House",
-      "auctions": 14300
+      "auctions": 20009
     }
   ],
   "upgrades": [
@@ -51,9 +51,9 @@
         "score": 14.5
       },
       "price": {
-        "copper": 10879,
+        "copper": 10280,
         "houseId": 111,
-        "listings": 474
+        "listings": 482
       },
       "mediaId": 15083,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg"
@@ -81,9 +81,9 @@
         "score": 16.8
       },
       "price": {
-        "copper": 10899,
+        "copper": 10498,
         "houseId": 111,
-        "listings": 137
+        "listings": 540
       },
       "mediaId": 252467,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/360286.jpg"
@@ -105,15 +105,15 @@
       "armor": 68,
       "dps": 0,
       "score": 18.5,
-      "delta": 2.5,
+      "delta": 4.4,
       "current": {
-        "name": "Cabalist Belt of the Beast",
-        "score": 16
+        "name": "Lord's Girdle of the Bandit",
+        "score": 14.1
       },
       "price": {
-        "copper": 6767,
+        "copper": 6999,
         "houseId": 111,
-        "listings": 9
+        "listings": 48
       },
       "mediaId": 14652,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
@@ -140,9 +140,9 @@
         "score": 4.6
       },
       "price": {
-        "copper": 12150,
-        "houseId": 111,
-        "listings": 8
+        "copper": 10000,
+        "houseId": 119,
+        "listings": 17
       },
       "mediaId": 5029,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
@@ -169,9 +169,9 @@
         "score": 10.1
       },
       "price": {
-        "copper": 9995,
+        "copper": 10062,
         "houseId": 111,
-        "listings": 213
+        "listings": 259
       },
       "mediaId": 8195,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133755.jpg"
@@ -199,9 +199,9 @@
         "score": 14.5
       },
       "price": {
-        "copper": 11000,
+        "copper": 10443,
         "houseId": 111,
-        "listings": 194
+        "listings": 382
       },
       "mediaId": 252546,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg"
@@ -229,9 +229,9 @@
         "score": 20.2
       },
       "price": {
-        "copper": 3030,
+        "copper": 2901,
         "houseId": 110,
-        "listings": 195
+        "listings": 207
       },
       "mediaId": 5739,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg"
@@ -258,17 +258,17 @@
         "score": 20.2
       },
       "price": {
-        "copper": 4565,
+        "copper": 4333,
         "houseId": 110,
-        "listings": 164
+        "listings": 133
       },
       "mediaId": 8175,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg"
     }
   ],
   "rulesetId": 3,
-  "scannedItems": 6378,
-  "unknownItems": 3271,
+  "scannedItems": 6422,
+  "unknownItems": 3296,
   "weights": {
     "AGILITY": 1,
     "STRENGTH": 0.9,

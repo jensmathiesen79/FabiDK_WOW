@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T06:21:12.482Z",
+  "last_updated": "2026-12-30T23:36:49.602Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
@@ -120,21 +120,21 @@
     {
       "slot": "FINGER_1",
       "slotName": "Ring 1",
-      "id": 6757,
-      "name": "Jaina's Signet Ring",
+      "id": 6748,
+      "name": "Monkey Ring",
       "quality": "uncommon",
       "inv": "FINGER",
       "c": 4,
       "sc": 0,
       "ilvl": null,
       "st": {
-        "STRENGTH": 3,
-        "STAMINA": 7
+        "AGILITY": 5,
+        "SPIRIT": 5
       },
       "ar": 0,
       "dps": 0,
-      "mediaId": 6757,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
+      "mediaId": 6748,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133356.jpg"
     },
     {
       "slot": "TRINKET_1",
@@ -155,22 +155,21 @@
     {
       "slot": "LEGS",
       "slotName": "Legs",
-      "id": 9624,
-      "name": "Triprunner Dungarees",
-      "quality": "rare",
+      "id": 9964,
+      "name": "Warmonger's Leggings of the Tiger",
+      "quality": "uncommon",
       "inv": "LEGS",
       "c": 4,
-      "sc": 2,
+      "sc": 3,
       "ilvl": null,
       "st": {
-        "AGILITY": 18,
-        "STRENGTH": 3,
-        "STAMINA": 6
+        "AGILITY": 14,
+        "STRENGTH": 14
       },
-      "ar": 101,
+      "ar": 235,
       "dps": 0,
-      "mediaId": 9624,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg"
+      "mediaId": 9964,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
     },
     {
       "slot": "NECK",
@@ -281,22 +280,22 @@
     {
       "slot": "WAIST",
       "slotName": "Waist",
-      "id": 7535,
-      "name": "Cabalist Belt of the Beast",
+      "id": 10081,
+      "name": "Lord's Girdle of the Bandit",
       "quality": "uncommon",
       "inv": "WAIST",
       "c": 4,
-      "sc": 2,
+      "sc": 3,
       "ilvl": null,
       "st": {
-        "AGILITY": 6,
-        "STRENGTH": 4,
-        "STAMINA": 10
+        "AGILITY": 5,
+        "STAMINA": 12,
+        "ATTACK_POWER": 13
       },
-      "ar": 70,
+      "ar": 154,
       "dps": 0,
-      "mediaId": 7535,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
+      "mediaId": 10081,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132524.jpg"
     },
     {
       "slot": "MAIN_HAND",
@@ -337,9 +336,9 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "character-media: 404",
       "profile: 404",
       "equipment: 404",
+      "character-media: 404",
       "quests/completed: 404"
     ],
     "scrape": {
@@ -498,10 +497,10 @@
             "leg": {
               "id": "number",
               "item": "object",
-              "enchantments": "object",
               "slot": "object",
               "quantity": "number",
               "context": "number",
+              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -512,6 +511,7 @@
               "armor": "object",
               "stats": "object",
               "sell_price": "object",
+              "requirements": "object",
               "durability": "object"
             },
             "neck": {
@@ -950,15 +950,15 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/nav",
         "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
-        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
+        "https://navbar.blizzard.com/base-api/v1/en-us/nav",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
+        "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
       ],
       "domItems": 0
     }

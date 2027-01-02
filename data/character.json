@@ -1,10 +1,10 @@
 {
-  "last_updated": "2027-01-01T19:50:33.542Z",
+  "last_updated": "2027-01-02T06:07:49.952Z",
   "source": "scrape",
   "profile": {
     "name": "Fabi",
     "surname": "Stormhammer",
-    "level": 46,
+    "level": 47,
     "race": "Dwarf",
     "class": "Shaman",
     "faction": "Alliance",
@@ -174,21 +174,22 @@
     {
       "slot": "NECK",
       "slotName": "Neck",
-      "id": 12047,
-      "name": "Spectral Necklace of the Gorilla",
+      "id": 11196,
+      "name": "Mindburst Medallion",
       "quality": "uncommon",
       "inv": "NECK",
       "c": 4,
       "sc": 0,
       "ilvl": null,
       "st": {
-        "INTELLECT": 4,
-        "STRENGTH": 4
+        "INTELLECT": 6,
+        "SPELL_POWER": 6,
+        "SPIRIT": 5
       },
       "ar": 0,
       "dps": 0,
-      "mediaId": 12047,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
+      "mediaId": 11196,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg"
     },
     {
       "slot": "RANGED",
@@ -260,22 +261,22 @@
     {
       "slot": "SHOULDER",
       "slotName": "Shoulders",
-      "id": 9965,
-      "name": "Warmonger's Pauldrons of the Beast",
-      "quality": "uncommon",
+      "id": 17749,
+      "name": "Phytoskin Spaulders",
+      "quality": "rare",
       "inv": "SHOULDER",
       "c": 4,
-      "sc": 3,
+      "sc": 2,
       "ilvl": null,
       "st": {
-        "AGILITY": 6,
-        "STRENGTH": 5,
-        "STAMINA": 11
+        "AGILITY": 15,
+        "STAMINA": 9,
+        "NATURE_RESISTANCE": 10
       },
-      "ar": 201,
+      "ar": 111,
       "dps": 0,
-      "mediaId": 9965,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg"
+      "mediaId": 17749,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
     },
     {
       "slot": "WAIST",
@@ -336,10 +337,10 @@
   "completed_quests": null,
   "debug": {
     "apiWarnings": [
-      "profile: 404",
+      "quests/completed: 404",
       "equipment: 404",
-      "character-media: 404",
-      "quests/completed: 404"
+      "profile: 404",
+      "character-media: 404"
     ],
     "scrape": {
       "equipmentSource": "state:character.gear",
@@ -520,7 +521,6 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
-              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -530,7 +530,6 @@
               "binding": "object",
               "stats": "object",
               "sell_price": "object",
-              "requirements": "object",
               "is_subclass_hidden": "boolean"
             },
             "ranged": {
@@ -607,7 +606,6 @@
               "slot": "object",
               "quantity": "number",
               "context": "number",
-              "bonus_list": "object",
               "quality": "object",
               "name": "string",
               "media": "object",
@@ -950,15 +948,15 @@
         ]
       },
       "xhrUrls": [
-        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://navbar.blizzard.com/base-api/v1/en-us/nav",
+        "https://navbar.blizzard.com/base-api/v1/en-us/navfooter",
         "https://worldofwarcraft.blizzard.com/en-us/navbar/authenticate",
         "https://navbar.blizzard.com/base-api/v1/themes/nav",
         "https://geo.battle.net/",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/22011b0f-2c46-49a3-a7bf-5f98a4d4da65.json",
         "https://cdn.cookielaw.org/consent/22011b0f-2c46-49a3-a7bf-5f98a4d4da65/01991b0e-281b-7ba4-a546-a043fe139e03/en.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json",
-        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json"
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/v2/otPcTab.json",
+        "https://cdn.cookielaw.org/scripttemplates/202402.1.0/assets/otFlat.json"
       ],
       "domItems": 0
     }
